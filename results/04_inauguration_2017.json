@@ -1,0 +1,228 @@
+{
+  "speech_id": "04_inauguration_2017",
+  "rhetoric": {
+    "repetition_phrases": [
+      "We will",
+      "America first",
+      "Make America",
+      "The forgotten men and women",
+      "From this day forward",
+      "We will bring back",
+      "Your",
+      "One"
+    ],
+    "us_vs_them_score": 0.78,
+    "in_group_labels": [
+      "the people",
+      "citizens of America",
+      "forgotten men and women",
+      "Americans",
+      "struggling families",
+      "mothers and children in poverty",
+      "American workers",
+      "American families",
+      "righteous people"
+    ],
+    "out_group_labels": [
+      "Washington establishment",
+      "politicians",
+      "a small group in our Nation's Capital",
+      "the establishment",
+      "other countries",
+      "radical Islamic terrorism",
+      "those who make our products and steal our companies"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "anaphora",
+        "examples": [
+          "We will bring back our jobs. We will bring back our borders. We will bring back our wealth. And we will bring back our dreams.",
+          "We will make America strong again. We will make America wealthy again. We will make America proud again. We will make America safe again.",
+          "From this day forward... From this day forward"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "dark imagery",
+        "examples": [
+          "This American carnage stops right here and stops right now",
+          "rusted-out factories scattered like tombstones across the landscape",
+          "Mothers and children trapped in poverty"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "power transfer metaphor",
+        "examples": [
+          "we are transferring power from Washington, DC, and giving it back to you, the people",
+          "January 20, 2017, will be remembered as the day the people became the rulers of this Nation again"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "direct address",
+        "examples": [
+          "This is your day. This is your celebration",
+          "It belongs to you",
+          "your voice, your hopes, and your dreams will define our American destiny"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "biblical reference",
+        "examples": [
+          "The Bible tells us, 'How good and pleasant it is when God's people live together in unity'",
+          "we will be protected by God"
+        ],
+        "frequency": "low"
+      }
+    ],
+    "fear_hope_ratio": 1.8,
+    "call_to_action": [
+      "Join the effort to rebuild our country",
+      "Buy American and hire American",
+      "Put America's interests first",
+      "Think big and dream even bigger",
+      "Unite to make America great again"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Washington Establishment",
+        "mentions": 8,
+        "framing": "Small group in the capital that has reaped rewards while people bore costs; politicians who prospered while factories closed; protected themselves but not citizens"
+      },
+      {
+        "target": "Foreign Countries/Trade Partners",
+        "mentions": 6,
+        "framing": "Enriched at expense of American industry; made rich while American wealth dissipated; stealing companies and destroying jobs"
+      },
+      {
+        "target": "Radical Islamic Terrorism",
+        "mentions": 2,
+        "framing": "Enemy to be eradicated completely from the face of the Earth by uniting civilized world"
+      },
+      {
+        "target": "Politicians (All Talk No Action)",
+        "mentions": 4,
+        "framing": "Constantly complaining but never doing anything; time for empty talk is over"
+      }
+    ],
+    "summary": "This inaugural address frames American politics as a transfer of power from a corrupt Washington establishment back to the people, using dark 'American carnage' imagery to describe the current state while promising immediate restoration. The 'America First' doctrine is presented as a new governing vision that will prioritize American workers and families over globalist interests, with Trump positioning himself as the voice of forgotten citizens."
+  },
+  "sentiment": {
+    "overall_sentiment": -0.18,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.55},
+      {"emotion": "fear", "intensity": 0.50},
+      {"emotion": "pride", "intensity": 0.65},
+      {"emotion": "hope", "intensity": 0.60},
+      {"emotion": "contempt", "intensity": 0.52},
+      {"emotion": "joy", "intensity": 0.25},
+      {"emotion": "sadness", "intensity": 0.45}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": -0.35,
+        "dominant_emotion": "contempt",
+        "key_quote": "For too long, a small group in our Nation's Capital has reaped the rewards of Government while the people have borne the cost. Washington flourished, but the people did not share in its wealth."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.28,
+        "dominant_emotion": "sadness",
+        "key_quote": "This American carnage stops right here and stops right now."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.25,
+        "dominant_emotion": "hope",
+        "key_quote": "Together, we will make America strong again. We will make America wealthy again. We will make America proud again. We will make America safe again. And, yes, together, we will make America great again."
+      }
+    ],
+    "most_positive_quote": "No dream is too big, no challenge is too great. Nothing we want for our future is beyond our reach.",
+    "most_negative_quote": "Mothers and children trapped in poverty in our inner cities; rusted-out factories scattered like tombstones across the landscape of our Nation; an education system, flush with cash, but which leaves our young and beautiful students deprived of all knowledge; and the crime and the gangs and the drugs that have stolen too many lives and robbed our country of so much unrealized potential.",
+    "emotional_arc_summary": "The speech begins with contempt for the Washington establishment that has failed the people, moves through dark imagery of American decline and carnage in the middle section creating fear and sadness, then pivots to hope and pride in the closing with the 'Make America' refrain and calls for national unity. The overall tone is somber and combative despite being an inauguration, with negative emotions dominating the first two-thirds before the hopeful conclusion."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Power Transfer to the People",
+        "relevance": 0.95,
+        "key_phrases": ["transferring power from Washington", "giving it back to you", "day the people became the rulers", "forgotten men and women", "your moment"]
+      },
+      {
+        "topic": "America First Doctrine",
+        "relevance": 0.90,
+        "key_phrases": ["America first", "Americanism not globalism", "put America's interests first", "buy American and hire American", "benefit American workers"]
+      },
+      {
+        "topic": "Infrastructure Rebuilding",
+        "relevance": 0.75,
+        "key_phrases": ["rebuild our highways, bridges, tunnels, airports, schools, hospitals", "roads and bridges falling apart", "Third World condition", "put millions to work"]
+      },
+      {
+        "topic": "American Decline and Carnage",
+        "relevance": 0.85,
+        "key_phrases": ["American carnage", "rusted-out factories like tombstones", "inner cities poverty", "crime and gangs and drugs", "wealth dissipated"]
+      },
+      {
+        "topic": "Economic Nationalism",
+        "relevance": 0.80,
+        "key_phrases": ["protect our borders from ravages", "bring back our jobs", "made other countries rich", "factories shuttered and left", "stealing our companies"]
+      },
+      {
+        "topic": "National Unity",
+        "relevance": 0.65,
+        "key_phrases": ["one Nation", "come together", "loyalty to each other", "all bleed the same red blood", "Black or Brown or White"]
+      }
+    ],
+    "unique_topics": [
+      "The 'American carnage' metaphor",
+      "January 20, 2017 as historic transfer date",
+      "Thanking Obama and Michelle for gracious transition",
+      "Oath of allegiance to all Americans",
+      "Biblical unity reference",
+      "Birth of new millennium",
+      "Urban sprawl of Detroit vs windswept plains of Nebraska"
+    ],
+    "topic_transitions": "The speech follows a clear structure: ceremonial opening, diagnosis of current crisis, declaration of power transfer, policy priorities (America First, infrastructure, jobs), unity appeals, and inspirational closing. Trump uses temporal markers like 'from this day forward' and 'now' to signal major transitions between sections.",
+    "summary": "The inaugural address is dominated by the themes of power transfer from elites to the people, the 'America First' governing doctrine, and the dark imagery of American decline and carnage. Trump presents infrastructure rebuilding, economic nationalism, and job restoration as key priorities while framing his presidency as a historic moment when forgotten citizens reclaim control from a corrupt Washington establishment."
+  },
+  "linguistics": {
+    "reading_level": 6.8,
+    "avg_sentence_length": 15.3,
+    "vocabulary_diversity": 0.54,
+    "superlative_count": 18,
+    "superlative_examples": [
+      "very special meaning",
+      "most importantly",
+      "greatest assets",
+      "same great American flag",
+      "same almighty Creator",
+      "birth of a new millennium",
+      "old wisdom"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 4.2,
+      "we_us_our": 22.8,
+      "they_them_their": 6.3
+    },
+    "filler_phrases": [
+      "by the way",
+      "believe me",
+      "think big",
+      "once again"
+    ],
+    "signature_words": [
+      "great",
+      "beautiful",
+      "American",
+      "carnage",
+      "protected",
+      "together",
+      "dreams"
+    ],
+    "style_summary": "This inaugural address is more formal and elevated than Trump's typical campaign speeches, with a 6.8 grade reading level and longer average sentences (15.3 words). The exceptionally high use of 'we/us/our' pronouns (22.8%) emphasizes collective national identity and shared destiny, while the dramatically reduced 'I/me/my' usage (4.2%) reflects the ceremonial, less personal nature of an inaugural. Repetitive anaphora and parallel structure create rhetorical power in the closing sections."
+  }
+}

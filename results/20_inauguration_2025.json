@@ -1,0 +1,221 @@
+{
+  "speech_id": "20_inauguration_2025",
+  "rhetoric": {
+    "repetition_phrases": [
+      "We will",
+      "America first",
+      "Golden age",
+      "From this day",
+      "I will",
+      "Our country",
+      "Greater than ever before",
+      "Liberation Day"
+    ],
+    "us_vs_them_score": 0.75,
+    "in_group_labels": [
+      "American citizens",
+      "Our people",
+      "Patriots",
+      "We the people",
+      "Law-abiding citizens",
+      "Workers and families",
+      "One nation under God"
+    ],
+    "out_group_labels": [
+      "Radical establishment",
+      "Corrupt government",
+      "Illegal aliens",
+      "Dangerous criminals",
+      "Foreign enemies",
+      "Cartels",
+      "Previous administration"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "Declaration/Pronouncement",
+        "examples": [
+          "The golden age of America begins right now.",
+          "From this day forward, our country will flourish",
+          "As of today, it will henceforth be the official policy of the United States government that there are only two genders"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Anaphora",
+        "examples": [
+          "We will not be conquered, we will not be intimidated, we will not be broken, and we will not fail.",
+          "We will be prosperous, we will be proud, we will be strong"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Historical allusion",
+        "examples": [
+          "Americans pushed thousands of miles through a rugged land of untamed wilderness",
+          "won two world wars, defeated fascism and communism",
+          "planted the Stars and Stripes on the planet Mars"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "Religious invocation",
+        "examples": [
+          "I was saved by God to make America great again",
+          "one glorious nation under God",
+          "we will not forget our God"
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 0.9,
+    "call_to_action": [
+      "Reclaim sovereignty and restore safety",
+      "Support the administration's executive orders",
+      "Unite as one people under God",
+      "Seize the thrilling new era",
+      "Rebuild the nation together",
+      "Act with courage and vigor"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Previous administration",
+        "mentions": 18,
+        "framing": "Radical, corrupt, extracting wealth, protecting criminals, refusing to defend borders, stumbling into catastrophes"
+      },
+      {
+        "target": "Corrupt establishment",
+        "mentions": 12,
+        "framing": "Extracted power from citizens, weaponized justice, broken pillars of society, causing crisis of trust"
+      },
+      {
+        "target": "Illegal immigrants and criminals",
+        "mentions": 15,
+        "framing": "Invasion, dangerous, from prisons and mental institutions, protected by government while citizens abandoned"
+      },
+      {
+        "target": "Foreign adversaries",
+        "mentions": 8,
+        "framing": "China operating Panama Canal, taking advantage of America, not respecting us"
+      }
+    ],
+    "summary": "Trump's inauguration speech establishes immediate authority through executive declarations, framing his return as 'Liberation Day' and the beginning of America's 'golden age.' He balances traditional inaugural unity themes with sharp critiques of the outgoing administration, positioning himself as divinely saved to rescue America from decline. The speech is heavy on pronouncements of immediate policy changes while invoking American exceptionalism and manifest destiny."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.38,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.52},
+      {"emotion": "fear", "intensity": 0.38},
+      {"emotion": "pride", "intensity": 0.83},
+      {"emotion": "hope", "intensity": 0.78},
+      {"emotion": "contempt", "intensity": 0.58},
+      {"emotion": "joy", "intensity": 0.52},
+      {"emotion": "sadness", "intensity": 0.22}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.68,
+        "dominant_emotion": "pride",
+        "key_quote": "The golden age of America begins right now. From this day forward, our country will flourish and be respected again all over the world. We will be the envy of every nation."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.15,
+        "dominant_emotion": "anger",
+        "key_quote": "We have a government that cannot manage even a simple crisis at home while, at the same time, stumbling into a continuing catalogue of catastrophic events abroad. It fails to protect our magnificent, law-abiding American citizens but provides sanctuary and protection for dangerous criminals."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.82,
+        "dominant_emotion": "hope",
+        "key_quote": "The future is ours, and our golden age has just begun. Thank you. God bless America. Thank you all."
+      }
+    ],
+    "most_positive_quote": "My recent election is a mandate to completely and totally reverse a horrible betrayal and all of these many betrayals that have taken place and to give the people back their faith, their wealth, their democracy, and, indeed, their freedom.",
+    "most_negative_quote": "We have a government that has given unlimited funding to the defense of foreign borders but refuses to defend American borders or, more importantly, its own people.",
+    "emotional_arc_summary": "The inauguration speech is notably more optimistic than campaign speeches, opening with triumphant declarations of a new era beginning. It dips into criticism of past failures to establish contrast and justify immediate action, but maintains overall positive trajectory focused on restoration and greatness. The dominant emotions are pride in comeback and hope for future, with anger serving functional role of motivating change rather than being sustained mood."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "National emergency declarations",
+        "relevance": 0.94,
+        "key_phrases": ["southern border emergency", "energy emergency", "drill baby drill", "immediate action", "executive orders", "Liberation Day"]
+      },
+      {
+        "topic": "Border security and immigration",
+        "relevance": 0.91,
+        "key_phrases": ["illegal entry halted", "deportation", "Remain in Mexico", "cartels as terrorists", "Alien Enemies Act", "invasion"]
+      },
+      {
+        "topic": "American renewal and golden age",
+        "relevance": 0.88,
+        "key_phrases": ["golden age begins", "thriving new era", "restore greatness", "national success", "manifest destiny", "American dream"]
+      },
+      {
+        "topic": "Government reform",
+        "relevance": 0.82,
+        "key_phrases": ["Department of Government Efficiency", "restore trust", "end weaponization", "competency", "common sense revolution"]
+      },
+      {
+        "topic": "Energy dominance",
+        "relevance": 0.86,
+        "key_phrases": ["drill baby drill", "liquid gold", "end Green New Deal", "revoke EV mandate", "strategic reserves", "energy emergency"]
+      },
+      {
+        "topic": "Cultural and social issues",
+        "relevance": 0.78,
+        "key_phrases": ["two genders", "colorblind and merit-based", "free speech", "end censorship", "stop social engineering"]
+      }
+    ],
+    "unique_topics": [
+      "Gulf of America renaming",
+      "Mount McKinley restoration",
+      "Panama Canal taking back",
+      "External Revenue Service for tariffs",
+      "Mars mission and Stars and Stripes",
+      "Martin Luther King Day acknowledgment"
+    ],
+    "topic_transitions": "The speech follows a clear structure: triumphant opening, diagnosis of crisis, policy prescriptions through executive orders, then aspirational conclusion. Trump transitions by framing each policy area as part of comprehensive restoration, moving from border to economy to government to culture systematically. He uses 'from this day forward' as a transitional marker signaling immediate change.",
+    "summary": "The inauguration focuses on immediate executive action and emergency declarations, particularly on border and energy. Trump presents his return as a mandate for comprehensive reversal of predecessor's policies. The speech balances traditional inaugural themes of unity and American exceptionalism with specific policy announcements, framing every initiative as restoration rather than innovation. Shorter than typical inaugurals but packed with concrete policy commitments."
+  },
+  "linguistics": {
+    "reading_level": 7.1,
+    "avg_sentence_length": 15.6,
+    "vocabulary_diversity": 0.51,
+    "superlative_count": 47,
+    "superlative_examples": [
+      "greatest nation on earth",
+      "most powerful",
+      "most consequential election",
+      "largest deportation",
+      "most extraordinary citizens",
+      "greatest years in American history",
+      "most exceptional"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 9.4,
+      "we_us_our": 26.8,
+      "they_them_their": 8.2
+    },
+    "filler_phrases": [
+      "very simply",
+      "indeed",
+      "believe me",
+      "think of this",
+      "in other words",
+      "by the way"
+    ],
+    "signature_words": [
+      "golden",
+      "thriving",
+      "magnificent",
+      "glorious",
+      "exceptional",
+      "radical",
+      "beautiful",
+      "incredible"
+    ],
+    "style_summary": "The inauguration speech shows more formal structure than rally speeches while maintaining Trump's recognizable voice. Sentences are slightly longer and vocabulary more elevated for the occasion, though still accessible. Heavy use of declarative statements and future tense creates authoritative, forward-looking tone. Less conversational meandering than typical speeches, with tighter organization around policy announcements, though signature phrases and rhetorical patterns remain evident."
+  }
+}

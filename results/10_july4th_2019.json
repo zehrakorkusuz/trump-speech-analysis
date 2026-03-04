@@ -1,0 +1,183 @@
+{
+  "speech_id": "10_july4th_2019",
+  "rhetoric": {
+    "repetition_phrases": [
+      "United States",
+      "American flag",
+      "brave men and women",
+      "thank you",
+      "incredible",
+      "greatest"
+    ],
+    "us_vs_them_score": 0.25,
+    "in_group_labels": [
+      "Americans",
+      "patriots",
+      "heroes",
+      "warriors",
+      "brave citizens",
+      "American people"
+    ],
+    "out_group_labels": [
+      "enemy",
+      "tyrant",
+      "British",
+      "Nazis",
+      "terrorists"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "historical narrative",
+        "examples": [
+          "Continental Army and George Washington",
+          "D-Day invasion details",
+          "John Paul Jones naval battles"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "military tributes",
+        "examples": [
+          "Coast Guard heroism",
+          "Air Force supremacy",
+          "Navy SEALs operations",
+          "Marines at Iwo Jima"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "personal recognition",
+        "examples": [
+          "Gene Kranz NASA director",
+          "Dr. Emil Freireich cancer researcher",
+          "Earl Morse Honor Flights founder"
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 0.15,
+    "call_to_action": [
+      "join our military and make a truly great statement in life",
+      "never forget our heritage",
+      "stay true to our cause",
+      "remember our great history"
+    ],
+    "enemy_targets": [
+      {
+        "target": "historical enemies",
+        "mentions": 15,
+        "framing": "defeated tyrants, Nazis, terrorists who threatened American freedom"
+      },
+      {
+        "target": "terrorists",
+        "mentions": 3,
+        "framing": "enemies of America who will face righteous retribution"
+      }
+    ],
+    "summary": "This is a celebratory, patriotic speech focused on American military history and achievement with minimal political divisiveness. Trump emphasizes unity, heroism, and national pride through detailed historical narratives of military valor across all service branches, positioning America as defender of freedom throughout history."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.85,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.05},
+      {"emotion": "fear", "intensity": 0.1},
+      {"emotion": "pride", "intensity": 0.95},
+      {"emotion": "hope", "intensity": 0.75},
+      {"emotion": "contempt", "intensity": 0.05},
+      {"emotion": "joy", "intensity": 0.7},
+      {"emotion": "sadness", "intensity": 0.15}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.8,
+        "dominant_emotion": "pride",
+        "key_quote": "Together, we are part of one of the greatest stories ever told: the story of America. It is the epic tale of a great nation whose people have risked everything for what they know is right and what they know is true."
+      },
+      {
+        "segment": "middle",
+        "sentiment": 0.85,
+        "dominant_emotion": "pride",
+        "key_quote": "For over 65 years, no enemy air force has managed to kill a single American soldier because the skies belong to the United States of America."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.9,
+        "dominant_emotion": "pride",
+        "key_quote": "The future belongs to the brave, the strong, the proud, and the free. We are one people, chasing one dream, and one magnificent destiny."
+      }
+    ],
+    "most_positive_quote": "We are one people, chasing one dream, and one magnificent destiny. We all share the same heroes, the same home, the same heart, and we are all made by the same Almighty God.",
+    "most_negative_quote": "After the 1983 Marine barracks bombing in Beirut, which claimed the lives of 241 great U.S. servicemen, Marine Sergeant Jeffrey Nashton lay in bandages — so badly wounded, barely alive.",
+    "emotional_arc_summary": "The speech maintains consistently high positive sentiment throughout, with pride as the overwhelming dominant emotion. Brief moments of solemnity honor fallen soldiers, but these quickly transition back to celebratory patriotism. The emotional trajectory is remarkably stable and uplifting, avoiding the typical peaks and valleys of Trump's campaign speeches."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "military history and valor",
+        "relevance": 0.95,
+        "key_phrases": ["Coast Guard", "Air Force", "Navy", "Marines", "Army", "combat missions", "heroes"]
+      },
+      {
+        "topic": "American independence and founding",
+        "relevance": 0.8,
+        "key_phrases": ["Declaration of Independence", "Founding Fathers", "George Washington", "Continental Army"]
+      },
+      {
+        "topic": "American innovation and achievement",
+        "relevance": 0.65,
+        "key_phrases": ["Apollo 11", "Wright Brothers", "Edison", "space exploration"]
+      },
+      {
+        "topic": "American values and identity",
+        "relevance": 0.7,
+        "key_phrases": ["liberty", "freedom", "equality", "civil rights", "American spirit"]
+      }
+    ],
+    "unique_topics": [
+      "detailed history of each military branch",
+      "Coast Guard rescue operations",
+      "Air Force technological superiority",
+      "Navy SEALs and special operations",
+      "civil rights milestones",
+      "Clarence Henderson lunch counter sit-in"
+    ],
+    "topic_transitions": "The speech follows a chronological and organizational structure, moving from the founding of America through each military service branch in order (Coast Guard, Air Force, Navy, Marines, Army), with each section following a pattern of historical origin, key battles, and modern capabilities. Brief interludes honor civilians and innovators before returning to military themes.",
+    "summary": "This is a tightly focused patriotic address centered almost entirely on military history and American exceptionalism. Each service branch receives detailed historical treatment with specific battles and heroes highlighted. The speech avoids contemporary political issues, instead emphasizing shared national heritage and military sacrifice across generations."
+  },
+  "linguistics": {
+    "reading_level": 7.2,
+    "avg_sentence_length": 16.8,
+    "vocabulary_diversity": 0.68,
+    "superlative_count": 42,
+    "superlative_examples": [
+      "greatest stories ever told",
+      "most just and virtuous republic",
+      "most powerful weapons systems",
+      "greatest soldiers on Earth",
+      "single greatest nation",
+      "most extraordinary heritage"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 2.1,
+      "we_us_our": 48.3,
+      "they_them_their": 15.6
+    },
+    "filler_phrases": [
+      "thank you",
+      "incredible",
+      "beautiful",
+      "think of it"
+    ],
+    "signature_words": [
+      "incredible",
+      "beautiful",
+      "great",
+      "brave",
+      "heroes",
+      "magnificent",
+      "glory"
+    ],
+    "style_summary": "The speech employs formal, ceremonial language appropriate for Independence Day, with very low first-person pronoun usage and extremely high collective 'we/us/our' pronouns emphasizing national unity. Sentence structure includes both short declarative statements and longer historical narratives. The reading level is slightly higher than typical Trump speeches, reflecting the formal occasion and detailed historical content."
+  }
+}

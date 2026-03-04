@@ -1,0 +1,270 @@
+{
+  "speech_id": "05_joint_congress_2017",
+  "rhetoric": {
+    "repetition_phrases": [
+      "we will",
+      "we must",
+      "we have",
+      "American people",
+      "the United States",
+      "make America great again",
+      "our country",
+      "our Nation"
+    ],
+    "us_vs_them_score": 0.65,
+    "in_group_labels": [
+      "Americans",
+      "citizens",
+      "our people",
+      "American workers",
+      "American families",
+      "the American Dream",
+      "our allies",
+      "heroes",
+      "veterans"
+    ],
+    "out_group_labels": [
+      "illegal immigrants",
+      "gang members",
+      "drug dealers",
+      "criminals",
+      "radical Islamic terrorism",
+      "terrorists",
+      "ISIS",
+      "other countries that take advantage"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "anaphora",
+        "examples": [
+          "We have seen... We have seen... We have seen...",
+          "We will... We will... We will..."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "tricolon",
+        "examples": [
+          "faith and family, not government and bureaucracy",
+          "the torch of truth, liberty, and justice",
+          "peace, sovereignty, security, and prosperity"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "pathos through personal stories",
+        "examples": [
+          "Megan Crowley's story",
+          "Jamiel Shaw's murdered son",
+          "Carryn Owens and fallen Navy SEAL Ryan"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "hyperbole",
+        "examples": [
+          "greatest forces for good in the history of the world",
+          "one of the largest increases in national defense spending in American history"
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 0.85,
+    "call_to_action": [
+      "make America great again",
+      "put America first",
+      "repeal and replace Obamacare",
+      "build the wall",
+      "enforce immigration laws",
+      "rebuild infrastructure",
+      "pass tax reform",
+      "support law enforcement"
+    ],
+    "enemy_targets": [
+      {
+        "target": "illegal immigrants",
+        "mentions": 15,
+        "framing": "criminals, gang members, drug dealers who murder innocent Americans and take jobs"
+      },
+      {
+        "target": "radical Islamic terrorism",
+        "mentions": 8,
+        "framing": "lawless savages, vile enemy threatening our nation"
+      },
+      {
+        "target": "ISIS",
+        "mentions": 4,
+        "framing": "network of lawless savages that must be demolished and destroyed"
+      },
+      {
+        "target": "Iran",
+        "mentions": 3,
+        "framing": "supporter of ballistic missiles and terrorism"
+      },
+      {
+        "target": "previous administration",
+        "mentions": 12,
+        "framing": "put on more debt than all other presidents combined, made mistakes for decades"
+      }
+    ],
+    "summary": "Trump presents a vision of American renewal built on nationalism, law and order, and opposition to illegal immigration and terrorism. The speech balances hope for economic prosperity with fear-based warnings about security threats, positioning himself as the protector of ordinary Americans against external dangers and past governmental failures."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.35,
+    "emotions": [
+      {
+        "emotion": "anger",
+        "intensity": 0.45
+      },
+      {
+        "emotion": "fear",
+        "intensity": 0.55
+      },
+      {
+        "emotion": "pride",
+        "intensity": 0.75
+      },
+      {
+        "emotion": "hope",
+        "intensity": 0.65
+      },
+      {
+        "emotion": "contempt",
+        "intensity": 0.40
+      },
+      {
+        "emotion": "joy",
+        "intensity": 0.35
+      },
+      {
+        "emotion": "sadness",
+        "intensity": 0.50
+      }
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.45,
+        "dominant_emotion": "hope",
+        "key_quote": "A new chapter of American greatness is now beginning. A new national pride is sweeping across our Nation. And a new surge of optimism is placing impossible dreams firmly within our grasp."
+      },
+      {
+        "segment": "middle",
+        "sentiment": 0.15,
+        "dominant_emotion": "fear",
+        "key_quote": "These two precious girls were brutally murdered while walking together in their hometown. Six members of the savage gang MS-13 have been charged with Kayla and Nisa's murders."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.55,
+        "dominant_emotion": "pride",
+        "key_quote": "We are one people with one destiny. We all bleed the same blood. We all salute the same great American flag. And we all are made by the same God."
+      }
+    ],
+    "most_positive_quote": "Think of the marvels we can achieve if we simply set free the dreams of our people. Cures to the illnesses that have always plagued us are not too much to hope. American footprints on distant worlds are not too big a dream.",
+    "most_negative_quote": "Their two teenage daughters — Kayla Cuevas and Nisa Mickens — were close friends on Long Island. But in September 2016, on the eve of Nisa's 16th Birthday, neither of them came home. These two precious girls were brutally murdered while walking together in their hometown.",
+    "emotional_arc_summary": "The speech begins with optimistic promises of American renewal and economic success, dips into darker territory with graphic stories of crime victims and security threats to justify policy positions, and concludes with an uplifting vision of national unity and future greatness. The emotional roller coaster serves to both inspire and alarm the audience."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "immigration and border security",
+        "relevance": 0.95,
+        "key_phrases": [
+          "enforce our immigration laws",
+          "build a great wall along our southern border",
+          "gang members, drug dealers, and criminals",
+          "merit-based immigration system"
+        ]
+      },
+      {
+        "topic": "economy and jobs",
+        "relevance": 0.85,
+        "key_phrases": [
+          "stock market has gained almost $3 trillion",
+          "created tens of thousands of new American jobs",
+          "historic tax reform",
+          "buy American and hire American"
+        ]
+      },
+      {
+        "topic": "national security and terrorism",
+        "relevance": 0.80,
+        "key_phrases": [
+          "radical Islamic terrorism",
+          "demolish and destroy ISIS",
+          "rebuild the military",
+          "keep our Nation safe"
+        ]
+      },
+      {
+        "topic": "healthcare reform",
+        "relevance": 0.70,
+        "key_phrases": [
+          "repeal and replace Obamacare",
+          "Obamacare is collapsing",
+          "lower the cost of health insurance",
+          "preexisting conditions"
+        ]
+      },
+      {
+        "topic": "infrastructure",
+        "relevance": 0.65,
+        "key_phrases": [
+          "$1 trillion investment in infrastructure",
+          "new roads, bridges, tunnels, airports, and railways",
+          "our infrastructure at home has so badly crumbled"
+        ]
+      }
+    ],
+    "unique_topics": [
+      "Keystone and Dakota Access pipelines",
+      "school choice and education reform",
+      "FDA approval process reform",
+      "coal mining regulations",
+      "Trans-Pacific Partnership withdrawal"
+    ],
+    "topic_transitions": "Trump moves fluidly between policy areas using personal stories as bridges. He transitions from economic achievements to immigration by invoking crime victims, from healthcare to infrastructure through broader themes of American renewal, and from domestic to foreign policy through the lens of military strength. The speech follows a pattern of stating problems inherited from predecessors, announcing actions taken, and promising future solutions.",
+    "summary": "The speech comprehensively covers Trump's policy agenda with heavy emphasis on immigration enforcement, economic nationalism, and national security. Personal stories of victims and heroes serve as emotional anchors for policy positions, while broad themes of American greatness and renewal tie disparate topics together into a coherent nationalist vision."
+  },
+  "linguistics": {
+    "reading_level": 6.8,
+    "avg_sentence_length": 18.5,
+    "vocabulary_diversity": 0.42,
+    "superlative_count": 47,
+    "superlative_examples": [
+      "greatest forces for good",
+      "biggest tax cuts",
+      "largest increases in national defense spending",
+      "best year in their 20-year history",
+      "worst financial recovery in 65 years",
+      "most important thing",
+      "strongest it has ever been",
+      "highest rates anywhere in the world"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 8.5,
+      "we_us_our": 42.3,
+      "they_them_their": 12.7
+    },
+    "filler_phrases": [
+      "very much",
+      "I will tell you",
+      "believe me",
+      "by the way",
+      "thank you",
+      "so important"
+    ],
+    "signature_words": [
+      "great",
+      "incredible",
+      "tremendous",
+      "beautiful",
+      "fantastic",
+      "badly",
+      "disaster",
+      "sad"
+    ],
+    "style_summary": "The speech employs simple, direct language with short sentences and frequent repetition of key phrases. Trump heavily favors collective pronouns (we, our) to build unity while using superlatives and emotional language extensively. The vocabulary is accessible and conversational, with a reading level appropriate for a general audience, though the heavy use of anaphora and tricolon adds rhetorical sophistication."
+  }
+}

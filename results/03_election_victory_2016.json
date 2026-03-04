@@ -1,0 +1,194 @@
+{
+  "speech_id": "03_election_victory_2016",
+  "rhetoric": {
+    "repetition_phrases": [
+      "Thank you",
+      "We will",
+      "We are going to",
+      "Great",
+      "Incredible",
+      "I want to thank",
+      "Tremendous"
+    ],
+    "us_vs_them_score": 0.25,
+    "in_group_labels": [
+      "Americans",
+      "all of Americans",
+      "Republicans and Democrats and independents",
+      "hard-working men and women",
+      "Americans from all races, religions, backgrounds",
+      "forgotten men and women",
+      "veterans",
+      "our people",
+      "the world community"
+    ],
+    "out_group_labels": [
+      "Those who have chosen not to support me"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "gratitude and acknowledgment",
+        "examples": [
+          "I want to thank my parents, who I know are looking down on me right now",
+          "We owe her a major debt of gratitude for her service to our country",
+          "I want to give a very special thanks to our former mayor, Rudy Giuliani"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "unity appeals",
+        "examples": [
+          "Now it is time for America to bind the wounds of division, have to get together",
+          "I pledge to every citizen of our land that I will be President for all of Americans",
+          "I'm reaching out to you for your guidance and your help"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "anaphora",
+        "examples": [
+          "We're going to rebuild... We're going to rebuild... We will embark... We will harness",
+          "No dream is too big, no challenge is too great"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "forward-looking vision",
+        "examples": [
+          "It is going to be a beautiful thing",
+          "We will dream of things for our country, and beautiful things and successful things once again"
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 0.15,
+    "call_to_action": [
+      "Come together as one united people",
+      "Bind the wounds of division",
+      "Work together to rebuild the nation",
+      "Begin the urgent task of renewing the American dream",
+      "Dream big and bold and daring"
+    ],
+    "enemy_targets": [],
+    "summary": "This is a conciliatory, gracious victory speech that emphasizes unity, gratitude, and healing rather than attacking opponents. Trump extends an olive branch to Clinton supporters, acknowledges her service, and positions his presidency as inclusive and focused on bringing all Americans together to rebuild the nation. The rhetoric shifts dramatically from campaign mode to presidential tone."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.68,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.05},
+      {"emotion": "fear", "intensity": 0.10},
+      {"emotion": "pride", "intensity": 0.75},
+      {"emotion": "hope", "intensity": 0.82},
+      {"emotion": "contempt", "intensity": 0.02},
+      {"emotion": "joy", "intensity": 0.70},
+      {"emotion": "sadness", "intensity": 0.08}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.55,
+        "dominant_emotion": "gratitude",
+        "key_quote": "I've just received a call from Secretary Clinton. She congratulated us. It's about us. On our victory, and I congratulated her and her family on a very, very hard-fought campaign."
+      },
+      {
+        "segment": "middle",
+        "sentiment": 0.72,
+        "dominant_emotion": "hope",
+        "key_quote": "Every single American will have the opportunity to realize his or her fullest potential. The forgotten men and women of our country will be forgotten no longer."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.78,
+        "dominant_emotion": "pride",
+        "key_quote": "It's been an amazing two-year period, and I love this country. Thank you."
+      }
+    ],
+    "most_positive_quote": "No dream is too big, no challenge is too great. Nothing we want for our future is beyond our reach.",
+    "most_negative_quote": "This political stuff is nasty, and it is tough.",
+    "emotional_arc_summary": "The speech begins with gracious acknowledgment of Clinton and a call for unity, builds through the middle with hopeful vision for rebuilding America and helping forgotten citizens, and concludes with expressions of love for country and gratitude to supporters. The overwhelming sentiment is positive, marked by hope, pride, and joy, with virtually no anger or contempt present."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Unity and Healing",
+        "relevance": 0.90,
+        "key_phrases": ["bind the wounds of division", "come together", "one united people", "President for all of Americans", "reaching out"]
+      },
+      {
+        "topic": "Gratitude and Acknowledgment",
+        "relevance": 0.85,
+        "key_phrases": ["I want to thank", "debt of gratitude", "incredible people", "tremendous support", "special thanks"]
+      },
+      {
+        "topic": "Infrastructure Rebuilding",
+        "relevance": 0.70,
+        "key_phrases": ["rebuild our highways, bridges, tunnels, airports, schools, hospitals", "infrastructure", "put millions of our people to work"]
+      },
+      {
+        "topic": "Veterans Care",
+        "relevance": 0.60,
+        "key_phrases": ["take care of our great veterans", "incredible people", "greatest honors", "18-month journey"]
+      },
+      {
+        "topic": "Economic Growth",
+        "relevance": 0.65,
+        "key_phrases": ["great economic plan", "double our growth", "strongest economy anywhere in the world", "national growth and renewal"]
+      },
+      {
+        "topic": "Movement vs Campaign",
+        "relevance": 0.75,
+        "key_phrases": ["not a campaign but rather an incredible and great movement", "millions of hard-working men and women", "historic movement"]
+      }
+    ],
+    "unique_topics": [
+      "Praising Hillary Clinton's service and hard work",
+      "Thanking family members individually",
+      "Acknowledging Secret Service and law enforcement",
+      "Calling the campaign 'complicated business'",
+      "Expressing love for the country",
+      "Mentioning international relationships and world community"
+    ],
+    "topic_transitions": "The speech flows naturally from gracious opening about Clinton, to unity appeals, to policy vision, to extensive personal thanks to family and staff, and finally to closing inspiration. Trump uses 'now' and 'next' as transition words and moves fluidly between gratitude, vision, and personal acknowledgment.",
+    "summary": "The speech is dominated by themes of unity, gratitude, and healing, with extensive acknowledgment of supporters, family, and even political opponents. Trump presents a forward-looking vision focused on infrastructure, veterans, economic growth, and national renewal while repeatedly emphasizing inclusion and working together across party lines."
+  },
+  "linguistics": {
+    "reading_level": 5.3,
+    "avg_sentence_length": 12.4,
+    "vocabulary_diversity": 0.52,
+    "superlative_count": 22,
+    "superlative_examples": [
+      "very, very hard-fought campaign",
+      "tremendous potential",
+      "the best and brightest",
+      "strongest economy anywhere in the world",
+      "greatest honors",
+      "most honest and charitable people",
+      "amazing two-year period"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 11.5,
+      "we_us_our": 18.2,
+      "they_them_their": 3.1
+    },
+    "filler_phrases": [
+      "very, very",
+      "I mean",
+      "you know",
+      "by the way",
+      "believe me",
+      "I want to tell you",
+      "thank you"
+    ],
+    "signature_words": [
+      "great",
+      "incredible",
+      "tremendous",
+      "amazing",
+      "beautiful",
+      "special",
+      "thank",
+      "love"
+    ],
+    "style_summary": "This speech maintains Trump's characteristic simple vocabulary and short sentences (5th grade reading level) but shifts tone dramatically toward graciousness and positivity. The extremely high use of 'we/us/our' pronouns (18.2%) emphasizes collective unity and shared purpose, while the low use of 'they/them' (3.1%) reflects the absence of enemy framing. Superlatives focus on gratitude ('tremendous support') rather than attacks."
+  }
+}

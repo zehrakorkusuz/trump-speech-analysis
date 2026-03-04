@@ -1,0 +1,221 @@
+{
+  "speech_id": "18_2024_announcement",
+  "rhetoric": {
+    "repetition_phrases": [
+      "America first",
+      "Greatest ever",
+      "Never before",
+      "Make America great again",
+      "Golden age",
+      "We will",
+      "They want to",
+      "Think of it",
+      "Like never before"
+    ],
+    "us_vs_them_score": 0.88,
+    "in_group_labels": [
+      "American people",
+      "Working families",
+      "Patriots",
+      "Our movement",
+      "The greatest people on earth",
+      "Citizens",
+      "Trump administration"
+    ],
+    "out_group_labels": [
+      "Radical-left Democrats",
+      "Biden administration",
+      "Washington establishment",
+      "Corrupt forces",
+      "Entrenched interests",
+      "Globalists",
+      "Marxist radicals"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "Anaphora",
+        "examples": [
+          "We will make America powerful again. We will make America wealthy again. We will make America strong again.",
+          "We are a nation in decline. We are a failing nation."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Contrast/Antithesis",
+        "examples": [
+          "Two years ago, when I left office, the United States stood ready for its golden age... But now we are a nation in decline.",
+          "Instead of taxing our citizens to enrich other countries, we will tariff and tax foreign countries to enrich our citizens."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Hyperbole",
+        "examples": [
+          "greatest economy in the history of the world",
+          "most consequential election in the history of our country",
+          "most corrupt forces and entrenched interests imaginable"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Inclusive pronouns",
+        "examples": [
+          "This will not be my campaign. This will be our campaign altogether.",
+          "Together, we will lead America to new heights"
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 1.4,
+    "call_to_action": [
+      "I am asking for your vote",
+      "Go to DonaldJTrump.com",
+      "Support Save America PAC",
+      "Join the movement",
+      "Be excited about the future",
+      "Work together for renewal"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Joe Biden",
+        "mentions": 34,
+        "framing": "Face of failure, incompetent, destroying economy, creating crises, weak leader who falls asleep"
+      },
+      {
+        "target": "Radical-left Democrats",
+        "mentions": 28,
+        "framing": "Extreme ideology, government domination, destroying country, promoting socialism leading to communism"
+      },
+      {
+        "target": "Globalists and elites",
+        "mentions": 12,
+        "framing": "Selling out workers, unfair trade deals, enriching other nations at America's expense"
+      },
+      {
+        "target": "Big tech and woke corporations",
+        "mentions": 8,
+        "framing": "Weaponized censorship, part of corrupt system attacking movement"
+      }
+    ],
+    "summary": "Trump announces his 2024 candidacy by contrasting his administration's 'golden age' with Biden's 'nation in decline,' establishing a rescue narrative where only he can restore America's greatness. He emphasizes continuity with his first term while portraying the stakes as existential, framing the election as a mandate to reverse betrayals and reclaim the country from corrupt forces that have extracted wealth and power from citizens."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.05,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.68},
+      {"emotion": "fear", "intensity": 0.59},
+      {"emotion": "pride", "intensity": 0.72},
+      {"emotion": "hope", "intensity": 0.61},
+      {"emotion": "contempt", "intensity": 0.74},
+      {"emotion": "joy", "intensity": 0.31},
+      {"emotion": "sadness", "intensity": 0.38}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.68,
+        "dominant_emotion": "pride",
+        "key_quote": "America's comeback starts right now. Two years ago, when I left office, the United States stood ready for its golden age. Our nation was at the pinnacle of power, prosperity, and prestige."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.42,
+        "dominant_emotion": "anger",
+        "key_quote": "But now we are a nation in decline. We are a failing nation. For millions of Americans, the past two years under Joe Biden have been a time of pain, hardship, anxiety, and despair."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.58,
+        "dominant_emotion": "hope",
+        "key_quote": "America's golden age is just ahead. And together we will make America powerful again. We will make America wealthy again. We will make America strong again."
+      }
+    ],
+    "most_positive_quote": "And on behalf of Melania and myself and our entire family, I want to thank you all for being here tonight. It's a very special occasion at a very special place. You and all of those watching are the heart and soul of this incredible movement, and the greatest country in the history of the world.",
+    "most_negative_quote": "The blood-soaked streets of our once great cities are cesspools of violent crimes which are being watched all over the world. As leadership of other countries explained that this is what America and democracy is really all about. How sad.",
+    "emotional_arc_summary": "The speech follows a deliberate contrast structure: opening with nostalgic pride about his administration's achievements, descending into dire warnings about Biden-era decline and dystopian imagery of invasion and violence, then ascending to hopeful promises of restoration. The middle section sustains extended negativity to motivate the comeback narrative, while bookend sections emphasize optimism and destiny."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Economic decline and inflation",
+        "relevance": 0.89,
+        "key_phrases": ["inflation crisis", "highest in 50 years", "gas prices", "destroying economy", "wealthy again"]
+      },
+      {
+        "topic": "Border crisis and immigration",
+        "relevance": 0.92,
+        "key_phrases": ["southern border erased", "millions invading", "criminal aliens", "finish the wall", "remain in Mexico"]
+      },
+      {
+        "topic": "Trump administration achievements",
+        "relevance": 0.85,
+        "key_phrases": ["greatest economy", "energy independence", "strongest border", "defeated ISIS", "tax cuts"]
+      },
+      {
+        "topic": "American decline under Biden",
+        "relevance": 0.88,
+        "key_phrases": ["nation in decline", "failing nation", "embarrassed and humiliated", "weakened", "Afghanistan disaster"]
+      },
+      {
+        "topic": "2024 campaign vision",
+        "relevance": 0.81,
+        "key_phrases": ["golden age", "restoration", "America first", "bring back greatness", "not my campaign but our campaign"]
+      },
+      {
+        "topic": "Election integrity",
+        "relevance": 0.64,
+        "key_phrases": ["rigged election", "third world country", "voter ID", "paper ballots", "election night counting"]
+      }
+    ],
+    "unique_topics": [
+      "Death penalty for drug dealers",
+      "No tax on tips",
+      "G20 dinner where Biden didn't show up",
+      "China operating Panama Canal",
+      "Mars and American astronauts"
+    ],
+    "topic_transitions": "Trump structures the speech chronologically, beginning with his administration's achievements, transitioning to Biden's failures through specific policy reversals, then pivoting to his campaign announcement and detailed policy proposals. He uses personal anecdotes and specific examples to transition between abstract themes and concrete policies, often returning to the central contrast of then-versus-now.",
+    "summary": "The announcement speech emphasizes comprehensive policy failures under Biden across economy, borders, energy, and foreign policy, positioning Trump's return as urgent necessity. He dedicates substantial time to specific policy proposals including trade reform, energy dominance, and immigration enforcement, while maintaining the overarching narrative that America has fallen from grace but can be restored to unprecedented greatness."
+  },
+  "linguistics": {
+    "reading_level": 6.2,
+    "avg_sentence_length": 14.3,
+    "vocabulary_diversity": 0.46,
+    "superlative_count": 102,
+    "superlative_examples": [
+      "greatest economy in the history of the world",
+      "most disastrous",
+      "most embarrassing moment",
+      "largest deportation operation",
+      "biggest price",
+      "most consequential election",
+      "greatest movement"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 11.8,
+      "we_us_our": 22.4,
+      "they_them_their": 13.7
+    },
+    "filler_phrases": [
+      "you know",
+      "think of it",
+      "believe me",
+      "frankly",
+      "actually",
+      "by the way",
+      "to be honest",
+      "I will tell you"
+    ],
+    "signature_words": [
+      "incredible",
+      "tremendous",
+      "beautiful",
+      "disaster",
+      "horrible",
+      "radical",
+      "greatest",
+      "powerful"
+    ],
+    "style_summary": "Trump maintains his signature conversational style with frequent self-interruptions and audience engagement, though this formal announcement shows slightly more structured argumentation than rally speeches. He employs extensive repetition for emphasis, uses simple vocabulary with dramatic modifiers, and creates rhythm through parallel construction. The speech balances spontaneous asides with prepared policy points, creating an informal yet purposeful tone."
+  }
+}

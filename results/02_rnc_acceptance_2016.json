@@ -1,0 +1,250 @@
+{
+  "speech_id": "02_rnc_acceptance_2016",
+  "rhetoric": {
+    "repetition_phrases": [
+      "I am your voice",
+      "We will make America",
+      "believe me",
+      "Safety will be restored",
+      "America First",
+      "Never, ever",
+      "Law and order",
+      "The facts are",
+      "Hillary Clinton"
+    ],
+    "us_vs_them_score": 0.90,
+    "in_group_labels": [
+      "Americans",
+      "the American people",
+      "forgotten men and women",
+      "law enforcement",
+      "police officers",
+      "veterans",
+      "workers",
+      "families who lost children",
+      "victims of illegal immigration",
+      "inner city residents"
+    ],
+    "out_group_labels": [
+      "Hillary Clinton",
+      "politicians",
+      "special interests",
+      "elite media",
+      "big donors",
+      "lobbyists",
+      "illegal immigrants",
+      "criminals",
+      "ISIS",
+      "Islamic terrorists",
+      "Iran",
+      "the establishment",
+      "globalists"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "anaphora",
+        "examples": [
+          "We will make America strong again. We will make America proud again. We will make America safe again. We will make America great again.",
+          "It's failed them on education. It's failed them on jobs. It's failed them on crime."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "dark imagery",
+        "examples": [
+          "American carnage",
+          "rusted-out factories scattered like tombstones",
+          "violence in our streets and chaos in our communities"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "statistics as evidence",
+        "examples": [
+          "Homicides last year increased by 17 percent in America's fifty largest cities",
+          "Nearly 180,000 illegal immigrants with criminal records",
+          "We spent $2 trillion in Iraq"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "personal testimony",
+        "examples": [
+          "I am your voice",
+          "Nobody knows the system better than me, which is why I alone can fix it",
+          "I have embraced crying mothers"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "litany of failures",
+        "examples": [
+          "In 2009, pre-Hillary, ISIS was not even on the map. Libya was stable. Egypt was peaceful... After four years of Hillary Clinton, what do we have? ISIS has spread... Libya is in ruins..."
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 3.1,
+    "call_to_action": [
+      "Defeat Hillary Clinton in November",
+      "Restore law and order",
+      "Build a great border wall",
+      "Defeat ISIS",
+      "Put America First",
+      "Change leadership to change outcomes"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Hillary Clinton",
+        "mentions": 42,
+        "framing": "Corrupt, incompetent, criminal, puppet of special interests who caused ISIS, Libya chaos, and foreign policy disasters; illegally stored emails and faces no consequences"
+      },
+      {
+        "target": "Obama Administration",
+        "mentions": 18,
+        "framing": "Presided over rising crime, economic decline, doubled national debt, weak foreign policy that emboldened enemies"
+      },
+      {
+        "target": "Illegal Immigrants/Immigration System",
+        "mentions": 16,
+        "framing": "180,000 criminal immigrants roaming free, killing innocent Americans like Sarah Root, overwhelming communities"
+      },
+      {
+        "target": "ISIS/Islamic Terrorism",
+        "mentions": 14,
+        "framing": "Spreading barbarians who viciously murder Americans and LGBTQ citizens; product of failed Clinton foreign policy"
+      },
+      {
+        "target": "The Political System/Establishment",
+        "mentions": 12,
+        "framing": "Rigged by special interests, lobbyists, and big donors who control politicians and ignore working people"
+      },
+      {
+        "target": "Iran",
+        "mentions": 8,
+        "framing": "Received $150 billion for nothing, on path to nuclear weapons, taking over Iraq"
+      }
+    ],
+    "summary": "This is a dark, apocalyptic speech that paints America as a nation in crisis from crime, terrorism, and corruption, with Hillary Clinton as the singular villain responsible for chaos abroad and suffering at home. Trump positions himself as the uniquely qualified savior who will restore law and order and put America First, speaking for forgotten Americans against a corrupt establishment."
+  },
+  "sentiment": {
+    "overall_sentiment": -0.52,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.85},
+      {"emotion": "fear", "intensity": 0.80},
+      {"emotion": "pride", "intensity": 0.50},
+      {"emotion": "hope", "intensity": 0.35},
+      {"emotion": "contempt", "intensity": 0.88},
+      {"emotion": "joy", "intensity": 0.20},
+      {"emotion": "sadness", "intensity": 0.60}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": -0.40,
+        "dominant_emotion": "fear",
+        "key_quote": "Our Convention occurs at a moment of crisis for our nation. The attacks on our police, and the terrorism in our cities, threaten our very way of life."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.65,
+        "dominant_emotion": "anger",
+        "key_quote": "This is the legacy of Hillary Clinton: death, destruction, terrorism, and weakness."
+      },
+      {
+        "segment": "closing",
+        "sentiment": -0.15,
+        "dominant_emotion": "hope",
+        "key_quote": "We Will Make America Strong Again. We Will Make America Proud Again. We Will Make America Safe Again. And We Will Make America Great Again."
+      }
+    ],
+    "most_positive_quote": "No dream is too big, no challenge is too great. Nothing we want for our future is beyond our reach.",
+    "most_negative_quote": "This American carnage stops right here and stops right now.",
+    "emotional_arc_summary": "The speech opens with fear about national crisis and attacks on police, descends into sustained anger and contempt through the middle section attacking Hillary Clinton and cataloging American failures, then attempts to pivot to hope in the final section with the 'Make America' refrain. However, the overwhelming tone remains dark and fearful, with contempt for Clinton and anger at the establishment dominating throughout."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Crime and Law Enforcement",
+        "relevance": 0.90,
+        "key_phrases": ["attacks on our police", "violence in our streets", "17 percent increase in homicides", "law and order", "safety will be restored"]
+      },
+      {
+        "topic": "Hillary Clinton's Failures",
+        "relevance": 0.88,
+        "key_phrases": ["Hillary Clinton's legacy", "bad instincts and bad judgment", "email scandal", "rigged system", "special interests puppet"]
+      },
+      {
+        "topic": "Immigration and Border Security",
+        "relevance": 0.75,
+        "key_phrases": ["180,000 illegal immigrants", "build a great border wall", "sanctuary cities", "Sarah Root", "criminal records"]
+      },
+      {
+        "topic": "Islamic Terrorism",
+        "relevance": 0.72,
+        "key_phrases": ["ISIS", "Islamic terrorism", "Orlando shooting", "LGBTQ citizens", "defeat the barbarians"]
+      },
+      {
+        "topic": "Economic Decline",
+        "relevance": 0.68,
+        "key_phrases": ["African-American poverty", "trade deficit", "$19 trillion debt", "jobs and wealth", "NAFTA disaster"]
+      },
+      {
+        "topic": "Foreign Policy Disasters",
+        "relevance": 0.65,
+        "key_phrases": ["Libya in ruins", "Iran deal", "Syria civil war", "Iraq chaos", "American prestige"]
+      }
+    ],
+    "unique_topics": [
+      "Sarah Root murder case",
+      "Dallas police officers execution",
+      "Baton Rouge police shooting",
+      "Bernie Sanders supporters joining movement",
+      "Mike Pence introduction as running mate",
+      "Lyndon Johnson amendment on religious speech",
+      "NATO reform and terrorism focus"
+    ],
+    "topic_transitions": "The speech follows a structured progression: crisis declaration, statistical evidence of decline, Hillary Clinton's culpability, policy solutions, and closing vision. Trump uses transitional phrases like 'Now let us consider' and 'The first task' to move between major sections, but within sections he employs lists and repetition to hammer themes.",
+    "summary": "The speech is overwhelmingly focused on portraying America as a nation in crisis from crime, terrorism, immigration, and corruption, with Hillary Clinton positioned as the primary architect of these disasters. Trump systematically catalogs failures in domestic policy, foreign affairs, and the criminal justice system before presenting himself as the law and order candidate who will restore safety and put America First."
+  },
+  "linguistics": {
+    "reading_level": 6.2,
+    "avg_sentence_length": 13.8,
+    "vocabulary_diversity": 0.48,
+    "superlative_count": 38,
+    "superlative_examples": [
+      "the most basic duty of government",
+      "the largest increase in 25 years",
+      "one of the worst deals ever negotiated",
+      "the greatest ally in the region",
+      "the best intelligence gathering operation",
+      "my greatest compassion",
+      "the hardest-working guy"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 9.2,
+      "we_us_our": 15.8,
+      "they_them_their": 8.1
+    },
+    "filler_phrases": [
+      "believe me",
+      "let me tell you",
+      "think of this",
+      "and by the way",
+      "OK",
+      "folks",
+      "right"
+    ],
+    "signature_words": [
+      "disaster",
+      "great",
+      "tremendous",
+      "rigged",
+      "failing",
+      "weak",
+      "strong",
+      "believe"
+    ],
+    "style_summary": "This speech is more formal and structured than the campaign announcement, with a 6th grade reading level and slightly longer sentences, though still highly accessible. Trump uses extensive repetition and anaphora for rhetorical effect, particularly in the closing section. The high frequency of 'we/us/our' pronouns (15.8%) attempts to build collective identity while 'I/me/my' (9.2%) establishes personal authority and the 'I alone can fix it' message."
+  }
+}

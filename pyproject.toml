@@ -1,0 +1,20 @@
+[project]
+name = "trump-speech-analysis"
+version = "0.1.0"
+description = "LLM-powered analysis of Trump's top 20 historically significant speeches"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+    "pydantic>=2.0",
+    "streamlit>=1.38.0",
+    "plotly>=5.22.0",
+    "pandas>=2.2.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+analyze = "analysis.analyze:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"

@@ -1,0 +1,199 @@
+{
+  "speech_id": "09_sotu_2019",
+  "rhetoric": {
+    "repetition_phrases": [
+      "choose greatness",
+      "illegal immigration",
+      "southern border",
+      "walls work",
+      "American workers",
+      "the state of our Union is strong"
+    ],
+    "us_vs_them_score": 0.75,
+    "in_group_labels": [
+      "American people",
+      "American workers",
+      "law-abiding Americans",
+      "legal immigrants",
+      "American patriots",
+      "fellow citizens"
+    ],
+    "out_group_labels": [
+      "illegal aliens",
+      "criminal aliens",
+      "MS-13",
+      "coyotes and cartels",
+      "drug dealers",
+      "human traffickers",
+      "wealthy politicians",
+      "political class"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "anaphora",
+        "examples": [
+          "We can make our communities safer, our families stronger, our culture richer",
+          "We must choose between greatness or gridlock, results or resistance, vision or vengeance"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "personal testimony",
+        "examples": [
+          "Alice Johnson story",
+          "Matthew Charles story",
+          "Debra Bissell and Angel Moms"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "historical reference",
+        "examples": [
+          "D-Day veterans",
+          "Apollo 11 mission",
+          "Holocaust survivors"
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 0.9,
+    "call_to_action": [
+      "choose greatness",
+      "reject the politics of revenge, resistance, and retribution",
+      "secure our southern border",
+      "work together, compromise, and reach a deal",
+      "pass legislation to prohibit late-term abortion"
+    ],
+    "enemy_targets": [
+      {
+        "target": "illegal immigration",
+        "mentions": 47,
+        "framing": "moral crisis, threat to safety and security, exploitation of vulnerable people"
+      },
+      {
+        "target": "MS-13",
+        "mentions": 4,
+        "framing": "savage gang that murders Americans"
+      },
+      {
+        "target": "socialism",
+        "mentions": 3,
+        "framing": "destroys nations, threat to American freedom"
+      },
+      {
+        "target": "partisan investigations",
+        "mentions": 2,
+        "framing": "obstruction to economic progress"
+      }
+    ],
+    "summary": "Trump frames the speech as a choice between greatness and gridlock, heavily emphasizing border security and illegal immigration as a moral crisis while celebrating economic achievements. He uses personal stories of crime victims and heroes to create emotional appeal, positioning himself as defender of ordinary Americans against political elites and criminal threats."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.45,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.35},
+      {"emotion": "fear", "intensity": 0.4},
+      {"emotion": "pride", "intensity": 0.75},
+      {"emotion": "hope", "intensity": 0.65},
+      {"emotion": "contempt", "intensity": 0.5},
+      {"emotion": "joy", "intensity": 0.4},
+      {"emotion": "sadness", "intensity": 0.3}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.7,
+        "dominant_emotion": "hope",
+        "key_quote": "We meet tonight at a moment of unlimited potential. As we begin a new Congress, I stand here ready to work with you to achieve historic breakthroughs for all Americans."
+      },
+      {
+        "segment": "middle",
+        "sentiment": 0.1,
+        "dominant_emotion": "fear",
+        "key_quote": "Not one more American life should be lost because our Nation failed to control its very dangerous border."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.8,
+        "dominant_emotion": "pride",
+        "key_quote": "This is our future — our fate — and our choice to make. I am asking you to choose greatness."
+      }
+    ],
+    "most_positive_quote": "Together, we represent the most extraordinary Nation in all of history. What will we do with this moment? How will we be remembered?",
+    "most_negative_quote": "Year after year, countless Americans are murdered by criminal illegal aliens.",
+    "emotional_arc_summary": "The speech begins with optimistic appeals to unity and bipartisanship, descends into fear-based rhetoric around immigration and border security in the middle section, and concludes with soaring inspirational language about American greatness and unlimited potential. The emotional journey takes listeners from hope to fear and back to patriotic pride."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "border security and immigration",
+        "relevance": 0.95,
+        "key_phrases": ["southern border", "illegal immigration", "build the wall", "MS-13", "Angel Moms"]
+      },
+      {
+        "topic": "economic achievements",
+        "relevance": 0.85,
+        "key_phrases": ["economic boom", "5.3 million new jobs", "lowest unemployment", "wages rising"]
+      },
+      {
+        "topic": "bipartisan cooperation",
+        "relevance": 0.7,
+        "key_phrases": ["work together", "cooperation, compromise, and the common good", "criminal justice reform"]
+      },
+      {
+        "topic": "trade policy",
+        "relevance": 0.6,
+        "key_phrases": ["USMCA", "China tariffs", "fair trade"]
+      },
+      {
+        "topic": "healthcare and drug prices",
+        "relevance": 0.55,
+        "key_phrases": ["lower prescription drug prices", "pre-existing conditions", "childhood cancer"]
+      }
+    ],
+    "unique_topics": [
+      "longest government shutdown aftermath",
+      "Alice Johnson and criminal justice reform",
+      "D-Day 75th anniversary",
+      "Apollo 11 50th anniversary",
+      "late-term abortion legislation"
+    ],
+    "topic_transitions": "Trump begins with calls for unity and bipartisanship, quickly pivots to celebrating economic achievements, then makes a dramatic shift to immigration and border security which dominates the middle third of the speech. He transitions through trade, healthcare, military strength, and foreign policy before returning to inspirational themes about American greatness and unity.",
+    "summary": "The speech is overwhelmingly dominated by immigration and border security, which receives more attention than any other topic. Economic achievements are presented as evidence of Trump's success, while calls for bipartisanship serve as bookends. The structure moves from unity appeals to policy achievements to crisis framing around immigration, ending with patriotic inspiration."
+  },
+  "linguistics": {
+    "reading_level": 6.8,
+    "avg_sentence_length": 18.5,
+    "vocabulary_diversity": 0.62,
+    "superlative_count": 34,
+    "superlative_examples": [
+      "most extraordinary Nation",
+      "greatest soldiers",
+      "best it has ever been",
+      "most powerful on earth",
+      "hottest economy anywhere in the world",
+      "lowest unemployment in half a century"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 8.2,
+      "we_us_our": 42.5,
+      "they_them_their": 12.8
+    },
+    "filler_phrases": [
+      "look",
+      "believe me",
+      "by the way",
+      "think of it"
+    ],
+    "signature_words": [
+      "incredible",
+      "beautiful",
+      "great",
+      "tremendous",
+      "amazing",
+      "historic",
+      "unprecedented"
+    ],
+    "style_summary": "The speech uses accessible language at a middle-school reading level with short, punchy sentences. Trump employs heavy repetition of superlatives and adjectives like 'great' and 'incredible.' The dominant use of 'we/us/our' pronouns creates collective identity, while relatively low 'I/me/my' usage (for Trump) reflects the formal SOTU format. The style balances presidential formality with conversational elements."
+  }
+}

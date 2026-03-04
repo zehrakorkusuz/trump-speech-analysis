@@ -1,0 +1,290 @@
+{
+  "speech_id": "16_farewell_2021",
+  "rhetoric": {
+    "repetition_phrases": [
+      "We",
+      "We did",
+      "We passed",
+      "We achieved",
+      "Thank you",
+      "God bless",
+      "The best is yet to come",
+      "America first",
+      "Made in the USA"
+    ],
+    "us_vs_them_score": 0.25,
+    "in_group_labels": [
+      "Americans",
+      "American people",
+      "American workers",
+      "American families",
+      "Citizens",
+      "Hardworking patriots",
+      "Our nation",
+      "Peace-loving citizens"
+    ],
+    "out_group_labels": [
+      "Those who threaten us",
+      "Political violence perpetrators",
+      "Special interests",
+      "Corporations",
+      "Global entities"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "anaphora",
+        "examples": [
+          "We passed... We slashed... We fixed... We restored...",
+          "We created... We joined... We grieve...",
+          "I want to thank... I also want to thank..."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "tricolon",
+        "examples": [
+          "rebuild our country, to renew its spirit, and to restore the allegiance",
+          "safe, strong, proud, and free",
+          "incredible, decent, faithful, and peace-loving citizens"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "historical framing",
+        "examples": [
+          "first President in decades who has started no new wars",
+          "first new branch of the United States Armed Forces in 75 years",
+          "nearly 250 years, in the face of every challenge"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "list of achievements",
+        "examples": [
+          "We passed the largest package of tax cuts... slashed more job-killing regulations... fixed our broken trade deals...",
+          "We confirmed three new justices... appointed nearly 300 federal judges..."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "inspirational imagery",
+        "examples": [
+          "towering new summits for America",
+          "open skylines and imagining infinite possibilities",
+          "land of hope, of light, and of glory"
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 0.15,
+    "call_to_action": [
+      "Never lose faith in America",
+      "Never forsake our belief in America",
+      "Sustain and instill our shared national identity",
+      "Protect free expression and open debate",
+      "Hold deep and devoted love of country",
+      "Pray for the new administration's success"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Political violence/Capitol assault",
+        "mentions": 2,
+        "framing": "Horrified by it, must never be tolerated, attack on everything we cherish"
+      },
+      {
+        "target": "Political censorship",
+        "mentions": 3,
+        "framing": "Violates core values, shutting down free debate, not who we are"
+      },
+      {
+        "target": "Loss of confidence (abstract)",
+        "mentions": 4,
+        "framing": "Greatest danger we face, threat to national greatness, could allow censorship"
+      }
+    ],
+    "summary": "Trump's farewell address is markedly different from his campaign rhetoric, adopting a presidential tone focused on achievements and national unity. He condemns the Capitol assault, extends best wishes to the incoming administration, and emphasizes American values and shared identity while warning against censorship and loss of national confidence."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.65,
+    "emotions": [
+      {
+        "emotion": "anger",
+        "intensity": 0.1
+      },
+      {
+        "emotion": "fear",
+        "intensity": 0.2
+      },
+      {
+        "emotion": "pride",
+        "intensity": 0.9
+      },
+      {
+        "emotion": "hope",
+        "intensity": 0.75
+      },
+      {
+        "emotion": "contempt",
+        "intensity": 0.05
+      },
+      {
+        "emotion": "joy",
+        "intensity": 0.4
+      },
+      {
+        "emotion": "sadness",
+        "intensity": 0.35
+      }
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.7,
+        "dominant_emotion": "pride",
+        "key_quote": "As I conclude my term as the 45th President of the United States, I stand before you truly proud of what we have achieved together. We did what we came here to do — and so much more."
+      },
+      {
+        "segment": "middle",
+        "sentiment": 0.65,
+        "dominant_emotion": "pride",
+        "key_quote": "With the support and prayers of the American people, we achieved more than anyone thought possible. Nobody thought we could even come close."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.75,
+        "dominant_emotion": "hope",
+        "key_quote": "I go from this majestic place with a loyal and joyful heart, an optimistic spirit, and a supreme confidence that for our country and for our children, the best is yet to come."
+      }
+    ],
+    "most_positive_quote": "As long as the American people hold in their hearts deep and devoted love of country, then there is nothing that this nation cannot achieve. Our communities will flourish. Our people will be prosperous. Our traditions will be cherished. Our faith will be strong. And our future will be brighter than ever before.",
+    "most_negative_quote": "All Americans were horrified by the assault on our Capitol. Political violence is an attack on everything we cherish as Americans. It can never be tolerated.",
+    "emotional_arc_summary": "The speech maintains a consistently positive and reflective tone throughout, centered on pride in achievements and hope for the future. Unlike Trump's typical combative speeches, this farewell avoids anger and contempt, instead expressing gratitude, optimism, and confidence. The emotional journey moves from proud retrospection to hopeful forward-looking vision, ending on uplift rather than grievance."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Presidential achievements",
+        "relevance": 0.95,
+        "key_phrases": [
+          "greatest economy in the history of the world",
+          "largest package of tax cuts",
+          "rebuilt the American military",
+          "three new Supreme Court justices",
+          "most secure border in U.S. history"
+        ]
+      },
+      {
+        "topic": "Economic accomplishments",
+        "relevance": 0.85,
+        "key_phrases": [
+          "record-low unemployment",
+          "reignited America's job creation",
+          "American manufacturing base",
+          "Made in the USA",
+          "148 stock market highs"
+        ]
+      },
+      {
+        "topic": "COVID-19 response",
+        "relevance": 0.7,
+        "key_phrases": [
+          "two vaccines with record-breaking speed",
+          "medical miracle",
+          "nine months",
+          "fastest economic recovery",
+          "grieve for every life lost"
+        ]
+      },
+      {
+        "topic": "Foreign policy achievements",
+        "relevance": 0.75,
+        "key_phrases": [
+          "first President in decades who has started no new wars",
+          "obliterated the ISIS caliphate",
+          "Abraham Accords",
+          "bringing our soldiers home",
+          "stood up to China"
+        ]
+      },
+      {
+        "topic": "American values and identity",
+        "relevance": 0.8,
+        "key_phrases": [
+          "shared national identity",
+          "free expression, free speech",
+          "faith in America",
+          "government answers to the people",
+          "equal dignity, equal treatment"
+        ]
+      },
+      {
+        "topic": "Capitol assault condemnation",
+        "relevance": 0.4,
+        "key_phrases": [
+          "horrified by the assault on our Capitol",
+          "Political violence is an attack",
+          "can never be tolerated"
+        ]
+      },
+      {
+        "topic": "Gratitude and thanks",
+        "relevance": 0.65,
+        "key_phrases": [
+          "honor beyond description",
+          "thank the American people",
+          "overwhelming gratitude",
+          "forever in your debt"
+        ]
+      }
+    ],
+    "unique_topics": [
+      "Pre-recorded format",
+      "Extending best wishes to new administration",
+      "Open debate and anti-censorship warning",
+      "Builder mentality and outsider status",
+      "Movement continuing beyond presidency",
+      "Motorcade crowds memory"
+    ],
+    "topic_transitions": "Trump moves systematically through achievements by category: economic, regulatory, trade, COVID response, foreign policy, military, judiciary, and border security. He then shifts to philosophical reflections on American values, warnings about censorship and loss of confidence, before closing with gratitude and optimism. The transitions are smooth and organized, unlike his typical rally speeches.",
+    "summary": "The farewell focuses heavily on cataloging Trump's self-described achievements across policy areas, framed as keeping promises to put America first. It balances retrospective pride with forward-looking optimism, emphasizing American values and national unity while warning against political censorship and loss of national confidence."
+  },
+  "linguistics": {
+    "reading_level": 8.5,
+    "avg_sentence_length": 22.4,
+    "vocabulary_diversity": 0.56,
+    "superlative_count": 34,
+    "superlative_examples": [
+      "greatest political movement in the history of our country",
+      "greatest economy in the history of the world",
+      "largest package of tax cuts",
+      "most secure border in U.S. history",
+      "most important",
+      "first President in decades",
+      "fastest economic recovery"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 7.5,
+      "we_us_our": 32.8,
+      "they_them_their": 1.2
+    },
+    "filler_phrases": [
+      "Thank you",
+      "Very, very",
+      "And that's what it is",
+      "You know what"
+    ],
+    "signature_words": [
+      "incredible",
+      "great",
+      "historic",
+      "unprecedented",
+      "magnificent",
+      "extraordinary",
+      "amazing",
+      "greatest",
+      "beautiful",
+      "remarkable"
+    ],
+    "style_summary": "This farewell speech shows Trump adopting a significantly more formal and presidential style than his typical rhetoric. The reading level is higher, sentences are longer and more structured, and vocabulary diversity increases. The extremely high 'we/us/our' usage emphasizes collective achievement while minimal 'they/them' pronouns reflect the absence of enemy attacks. Though superlatives remain prevalent, the overall tone is measured, scripted, and reflective rather than combative or stream-of-consciousness."
+  }
+}

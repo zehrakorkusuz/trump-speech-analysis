@@ -1,0 +1,218 @@
+{
+  "speech_id": "12_tulsa_rally_2020",
+  "rhetoric": {
+    "repetition_phrases": [
+      "fake news",
+      "sleepy Joe Biden",
+      "radical left",
+      "they don't want to",
+      "think of it",
+      "greatest in the world",
+      "nobody's ever seen anything like it"
+    ],
+    "us_vs_them_score": 0.95,
+    "in_group_labels": [
+      "you",
+      "warriors",
+      "American people",
+      "our people",
+      "patriots",
+      "hardworking Americans",
+      "the elite (redefined as Trump supporters)"
+    ],
+    "out_group_labels": [
+      "fake news",
+      "radical left",
+      "Democrats",
+      "thugs",
+      "looters",
+      "anarchists",
+      "rioters",
+      "bad people",
+      "sick people",
+      "maniacs",
+      "lunatics"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "storytelling and grievance",
+        "examples": [
+          "West Point ramp story",
+          "water drinking explanation",
+          "Boeing Air Force One negotiation"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "mockery and ridicule",
+        "examples": [
+          "Biden confusing states",
+          "Biden in his basement",
+          "Sleepy Joe can't control radical left",
+          "AOC has no sense, no credentials"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "direct audience engagement",
+        "examples": [
+          "You are warriors",
+          "Does everybody understand that story?",
+          "You're the elite, not them"
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 1.8,
+    "call_to_action": [
+      "vote on November 3rd",
+      "keep the White House",
+      "send Jim Inhofe back to Senate",
+      "don't let them destroy our country",
+      "get out and vote"
+    ],
+    "enemy_targets": [
+      {
+        "target": "fake news media",
+        "mentions": 38,
+        "framing": "most dishonest human beings, bad people, deliberately misrepresent everything"
+      },
+      {
+        "target": "Joe Biden",
+        "mentions": 42,
+        "framing": "puppet, confused, basement dwelling, doesn't know where he is, controlled by radicals"
+      },
+      {
+        "target": "radical left/Democrats",
+        "mentions": 56,
+        "framing": "want to destroy America, defund police, open borders, raise taxes, release criminals"
+      },
+      {
+        "target": "China",
+        "mentions": 18,
+        "framing": "sent us the plague, ripped us off for years, wants Biden to win"
+      },
+      {
+        "target": "protesters/rioters",
+        "mentions": 24,
+        "framing": "thugs, anarchists, stone cold crazy, very bad people, maniacs"
+      }
+    ],
+    "summary": "This is Trump's most combative and grievance-driven speech, delivered as his first rally amid COVID-19 pandemic. He spends extensive time defending himself against media criticism (ramp, water), attacks Biden relentlessly as mentally incompetent, and frames Democrats as violent anarchists who want to destroy America. The rhetoric is extremely divisive with minimal policy substance, focused instead on personal attacks, conspiracy theories, and stoking fear of left-wing chaos."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.15,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.85},
+      {"emotion": "fear", "intensity": 0.75},
+      {"emotion": "pride", "intensity": 0.5},
+      {"emotion": "hope", "intensity": 0.35},
+      {"emotion": "contempt", "intensity": 0.9},
+      {"emotion": "joy", "intensity": 0.3},
+      {"emotion": "sadness", "intensity": 0.2}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": -0.2,
+        "dominant_emotion": "anger",
+        "key_quote": "I've been watching the fake news for weeks now, and everything is negative. Don't go, don't come, don't do anything. We had some very bad people outside. They were doing bad things."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.1,
+        "dominant_emotion": "contempt",
+        "key_quote": "Joe Biden is a shameless hypocrite. Since 2003, he has delivered fawning eulogies at the funeral of three leading supporters of segregation, including a former member of the KKK, and yet Biden is now smearing as racist, tens of millions of people like yourselves."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.5,
+        "dominant_emotion": "hope",
+        "key_quote": "With your help, your devotion and your drive, we are going to keep on working, we are going to keep on fighting, and we are going to keep on winning, winning, winning."
+      }
+    ],
+    "most_positive_quote": "We are one movement, one people, one family, and one glorious nation under God. America will soon be thriving, like never before because, ladies and gentlemen of Oklahoma, the best is yet to come.",
+    "most_negative_quote": "These people are stone cold crazy. So if you want to save your [inaudible], you want to say that beautiful heritage of ours, we have a great heritage. We're a great country. You are so lucky I'm president, that's all I can tell you.",
+    "emotional_arc_summary": "The speech begins with raw anger and defensiveness about media coverage and protests, maintains high levels of contempt and fear throughout the middle sections attacking Biden and Democrats, and only briefly elevates to hope and pride in the final minutes. Unlike formal speeches, this rally never achieves sustained positive sentiment, remaining predominantly negative and combative throughout with anger and contempt as driving emotions."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "media criticism and personal grievances",
+        "relevance": 0.95,
+        "key_phrases": ["fake news", "West Point ramp", "water drinking", "dishonest media", "trending number one"]
+      },
+      {
+        "topic": "attacking Joe Biden",
+        "relevance": 0.9,
+        "key_phrases": ["sleepy Joe", "basement", "confused", "puppet of radical left", "47 years of failure"]
+      },
+      {
+        "topic": "law and order/protests",
+        "relevance": 0.85,
+        "key_phrases": ["thugs", "anarchists", "looters", "Seattle", "Minneapolis", "defund police", "rioters"]
+      },
+      {
+        "topic": "COVID-19",
+        "relevance": 0.7,
+        "key_phrases": ["Chinese virus", "Kung flu", "testing", "slow the testing down", "saved millions of lives"]
+      },
+      {
+        "topic": "economic recovery",
+        "relevance": 0.65,
+        "key_phrases": ["greatest economic year", "stock market records", "401ks", "next year will be incredible"]
+      }
+    ],
+    "unique_topics": [
+      "extended West Point ramp defense",
+      "water drinking controversy",
+      "Air Force One Boeing negotiation",
+      "Germany troop withdrawal",
+      "statue protection",
+      "John Hope Franklin Reconciliation Park announcement",
+      "Kung flu reference"
+    ],
+    "topic_transitions": "The speech has minimal structure, jumping erratically between topics based on association rather than logic. Trump moves from defending his ramp walk to attacking media to COVID to Biden to protests to economic promises, often circling back to the same grievances. The flow is stream-of-consciousness rather than organized, with extended digressions that lose the thread before returning to applause lines.",
+    "summary": "This is Trump's most self-focused speech, dominated by personal grievances about media coverage and defensive explanations of controversies. Traditional policy discussion is minimal, replaced by extended attacks on Biden's mental fitness and Democrats' alleged radicalism. The speech reflects the chaotic context of COVID, racial justice protests, and Trump's embattled position, resulting in a dark, angry tone focused on enemies rather than achievements."
+  },
+  "linguistics": {
+    "reading_level": 5.2,
+    "avg_sentence_length": 12.8,
+    "vocabulary_diversity": 0.48,
+    "superlative_count": 67,
+    "superlative_examples": [
+      "most dishonest human beings",
+      "greatest economic year",
+      "biggest fire I've ever seen",
+      "strongest 50 days in history",
+      "most dangerous cities",
+      "single greatest nation"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 32.5,
+      "we_us_our": 28.3,
+      "they_them_their": 24.8
+    },
+    "filler_phrases": [
+      "you know",
+      "by the way",
+      "think of it",
+      "believe me",
+      "I mean",
+      "right",
+      "okay",
+      "look"
+    ],
+    "signature_words": [
+      "incredible",
+      "beautiful",
+      "great",
+      "fake",
+      "crazy",
+      "tremendous",
+      "disaster",
+      "terrible"
+    ],
+    "style_summary": "This is Trump's most conversational and unfiltered speech, with the lowest reading level at fifth grade and shortest average sentence length. First-person pronouns dominate at 32.5%, reflecting intense self-focus on personal grievances. Heavy use of filler phrases and incomplete thoughts create a rambling, stream-of-consciousness style. The vocabulary diversity is extremely low with obsessive repetition of 'fake,' 'radical,' and 'sleepy Joe.' The informal register and fragmented syntax reflect the rally format and Trump's agitated emotional state."
+  }
+}

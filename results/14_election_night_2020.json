@@ -1,0 +1,260 @@
+{
+  "speech_id": "14_election_night_2020",
+  "rhetoric": {
+    "repetition_phrases": [
+      "We won",
+      "Think of this",
+      "Thank you very much",
+      "This is a fraud",
+      "We're winning",
+      "690,000 votes",
+      "They can't catch us",
+      "All of a sudden"
+    ],
+    "us_vs_them_score": 0.95,
+    "in_group_labels": [
+      "We",
+      "Our supporters",
+      "American people",
+      "Citizens of this country",
+      "Trump voters",
+      "Friendly Trump voters"
+    ],
+    "out_group_labels": [
+      "They",
+      "A very sad group of people",
+      "Democrats",
+      "Them",
+      "The other side"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "repetition",
+        "examples": [
+          "We won Texas. We won Texas. We won Texas.",
+          "Think of this. Think of this. Think of this.",
+          "Thank you very much (repeated 8 times)"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "hyperbole",
+        "examples": [
+          "the latest news conference I've ever had",
+          "millions and millions of people voted for us",
+          "This is a fraud on the American public",
+          "This is the most corrupt"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "false dilemma",
+        "examples": [
+          "either they were going to win or if they didn't win, they'll take us to court",
+          "We were winning everything and all of a sudden it was just called off"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "conspiracy implication",
+        "examples": [
+          "They knew they couldn't win so they said, 'Let's go to court.'",
+          "all of a sudden everything just stopped",
+          "We don't want them to find any ballots at four o'clock in the morning"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "premature declaration",
+        "examples": [
+          "Frankly, we did win this election.",
+          "We already have won it.",
+          "we are on the road to victory"
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 3.8,
+    "call_to_action": [
+      "We will not stand for it",
+      "We want all voting to stop",
+      "We'll be going to the US Supreme Court",
+      "Protect the integrity of the vote",
+      "Remain vigilant"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Unnamed Democrats/election officials",
+        "mentions": 22,
+        "framing": "Trying to disenfranchise voters, perpetrating fraud, finding ballots illegally, stealing the election"
+      },
+      {
+        "target": "The system/process",
+        "mentions": 15,
+        "framing": "Corrupt, fraudulent, stopped counting, mysterious vote dumps"
+      },
+      {
+        "target": "Media/announcers",
+        "mentions": 6,
+        "framing": "Declaring results prematurely, calling states incorrectly, part of the problem"
+      }
+    ],
+    "summary": "Trump's election night speech prematurely declares victory and alleges widespread fraud while votes are still being counted. He uses aggressive us-versus-them rhetoric to frame ongoing vote counting as theft, creating a narrative that he won and opponents are stealing it from him through corruption."
+  },
+  "sentiment": {
+    "overall_sentiment": -0.45,
+    "emotions": [
+      {
+        "emotion": "anger",
+        "intensity": 0.85
+      },
+      {
+        "emotion": "fear",
+        "intensity": 0.7
+      },
+      {
+        "emotion": "pride",
+        "intensity": 0.4
+      },
+      {
+        "emotion": "hope",
+        "intensity": 0.15
+      },
+      {
+        "emotion": "contempt",
+        "intensity": 0.8
+      },
+      {
+        "emotion": "joy",
+        "intensity": 0.1
+      },
+      {
+        "emotion": "sadness",
+        "intensity": 0.65
+      }
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.25,
+        "dominant_emotion": "pride",
+        "key_quote": "I want to thank the American people for their tremendous support, millions and millions of people voted for us tonight."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.65,
+        "dominant_emotion": "anger",
+        "key_quote": "This is a fraud on the American public. This is an embarrassment to our country. We were getting ready to win this election. Frankly, we did win this election."
+      },
+      {
+        "segment": "closing",
+        "sentiment": -0.35,
+        "dominant_emotion": "contempt",
+        "key_quote": "It's a very sad moment. To me this is a very sad moment and we will win this. And as far as I'm concerned, we already have won it."
+      }
+    ],
+    "most_positive_quote": "The results tonight have been phenomenal and we are getting ready... I mean, literally we were just all set to get outside and just celebrate something that was so beautiful, so good. Such a vote, such a success to citizens of this country have come out in record numbers.",
+    "most_negative_quote": "This is a fraud on the American public. This is an embarrassment to our country. We were getting ready to win this election. Frankly, we did win this election.",
+    "emotional_arc_summary": "The speech begins with celebratory pride that quickly deteriorates into anger and grievance. Trump shifts from thanking supporters to expressing outrage at alleged fraud, with emotions intensifying from disappointment to accusatory rage. The arc moves from anticipated celebration to declared victimhood, with sadness and contempt dominating the latter half."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Election fraud allegations",
+        "relevance": 0.95,
+        "key_phrases": [
+          "This is a fraud",
+          "major fraud in our nation",
+          "trying to disenfranchise",
+          "find any ballots at four o'clock in the morning"
+        ]
+      },
+      {
+        "topic": "State victories claimed",
+        "relevance": 0.9,
+        "key_phrases": [
+          "We won Florida",
+          "We won Texas",
+          "We won Georgia",
+          "690,000 votes in Pennsylvania",
+          "winning Michigan"
+        ]
+      },
+      {
+        "topic": "Legal action",
+        "relevance": 0.75,
+        "key_phrases": [
+          "going to the US Supreme Court",
+          "want all voting to stop",
+          "protect the integrity of the vote",
+          "use the law in a proper manner"
+        ]
+      },
+      {
+        "topic": "Vote counting process",
+        "relevance": 0.7,
+        "key_phrases": [
+          "all of a sudden everything just stopped",
+          "margins that we've won it by",
+          "64% of the vote in",
+          "They can't catch us"
+        ]
+      },
+      {
+        "topic": "Predicted this scenario",
+        "relevance": 0.6,
+        "key_phrases": [
+          "Did I predict this",
+          "I've been saying this from the day I heard they were going to send out tens of millions of ballots",
+          "either they were going to win or if they didn't win, they'll take us to court"
+        ]
+      }
+    ],
+    "unique_topics": [
+      "Phone call with Governor Greg Abbott",
+      "Comparison to Romney's concession",
+      "Reference to Newt Gingrich",
+      "Late night timing of press conference"
+    ],
+    "topic_transitions": "Trump moves erratically between celebrating state victories, alleging fraud, predicting legal battles, and expressing grievance. He repeatedly returns to vote totals and margins, using them as evidence of both his victory and the alleged fraud. The speech lacks clear structure, jumping between states and accusations.",
+    "summary": "The speech overwhelmingly focuses on fraud allegations while votes are still being counted. Trump claims premature victory in multiple states, frames ongoing counting as theft, and announces plans for Supreme Court intervention, creating a narrative that the election is being stolen in real-time."
+  },
+  "linguistics": {
+    "reading_level": 5.2,
+    "avg_sentence_length": 14.3,
+    "vocabulary_diversity": 0.35,
+    "superlative_count": 12,
+    "superlative_examples": [
+      "latest news conference I've ever had",
+      "biggest night",
+      "never been anything like it",
+      "most corrupt",
+      "most fraudulent thing"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 11.5,
+      "we_us_our": 22.8,
+      "they_them_their": 15.7
+    },
+    "filler_phrases": [
+      "Thank you very much",
+      "Think of this",
+      "I mean",
+      "Look",
+      "You know what",
+      "All of a sudden"
+    ],
+    "signature_words": [
+      "tremendous",
+      "fraud",
+      "sad",
+      "winning",
+      "incredible",
+      "amazing",
+      "phenomenal",
+      "beautiful",
+      "literally"
+    ],
+    "style_summary": "This speech shows Trump at his most stream-of-consciousness, with very short sentences and low reading level. Heavy repetition of phrases like 'We won Texas' and 'Think of this' creates emphasis through redundancy. The high use of 'they/them' pronouns reflects the antagonistic framing, while simple vocabulary and conversational interjections maintain his characteristic informal style even in this crisis moment."
+  }
+}

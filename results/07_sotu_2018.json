@@ -1,0 +1,276 @@
+{
+  "speech_id": "07_sotu_2018",
+  "rhetoric": {
+    "repetition_phrases": [
+      "American",
+      "we have",
+      "we will",
+      "our country",
+      "together",
+      "the state of our Union is strong",
+      "all Americans",
+      "one team, one people"
+    ],
+    "us_vs_them_score": 0.70,
+    "in_group_labels": [
+      "Americans",
+      "all Americans",
+      "American workers",
+      "American families",
+      "American dreamers",
+      "patriots",
+      "heroes",
+      "one people"
+    ],
+    "out_group_labels": [
+      "MS-13",
+      "gang members",
+      "illegal immigrants",
+      "criminals",
+      "terrorists",
+      "drug dealers and pushers",
+      "ISIS",
+      "rogue regimes"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "anaphora",
+        "examples": [
+          "We saw... We saw... We saw...",
+          "We want... We want... We want...",
+          "If you... If you... If you..."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "pathos through personal stories",
+        "examples": [
+          "Preston Sharp placing 40,000 flags at veterans' graves",
+          "Parents of MS-13 victims Kayla and Nisa",
+          "Officer Ryan Holets adopting baby Hope",
+          "Ji Seong-ho's escape from North Korea"
+        ],
+        "frequency": "very high"
+      },
+      {
+        "device": "tricolon",
+        "examples": [
+          "safe, strong, and proud America",
+          "faith and family, not government and bureaucracy",
+          "hope, pride, and the American way"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "inclusive language",
+        "examples": [
+          "all of us, together, as one team, one people, and one American family",
+          "We all share the same home, the same heart, the same destiny"
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 0.75,
+    "call_to_action": [
+      "close deadly loopholes for MS-13",
+      "pass immigration reform with four pillars",
+      "end the visa lottery",
+      "stop chain migration",
+      "build the wall",
+      "fight the opioid epidemic",
+      "get tougher on drug dealers",
+      "fund the military"
+    ],
+    "enemy_targets": [
+      {
+        "target": "MS-13",
+        "mentions": 11,
+        "framing": "savage gang that brutally murders teenagers, exploits loopholes to enter country"
+      },
+      {
+        "target": "illegal immigration system",
+        "mentions": 18,
+        "framing": "deadly loopholes, allows drugs and gangs, causes loss of innocent lives, outdated rules"
+      },
+      {
+        "target": "ISIS",
+        "mentions": 7,
+        "framing": "killers we've liberated territory from, place bombs in civilian hospitals, pure evil"
+      },
+      {
+        "target": "North Korea regime",
+        "mentions": 9,
+        "framing": "cruel dictatorship, oppressed citizens more brutally than any regime, depraved character"
+      },
+      {
+        "target": "Iran",
+        "mentions": 5,
+        "framing": "corrupt dictatorship, crimes against their people, flawed nuclear deal"
+      }
+    ],
+    "summary": "Trump's first State of the Union emphasizes national unity and economic achievements while using emotionally charged stories of crime victims to justify hardline immigration policies. The rhetoric balances celebration of American strength with warnings about security threats, positioning his four-pillar immigration plan as both compassionate and necessary for safety."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.42,
+    "emotions": [
+      {
+        "emotion": "anger",
+        "intensity": 0.40
+      },
+      {
+        "emotion": "fear",
+        "intensity": 0.50
+      },
+      {
+        "emotion": "pride",
+        "intensity": 0.85
+      },
+      {
+        "emotion": "hope",
+        "intensity": 0.70
+      },
+      {
+        "emotion": "contempt",
+        "intensity": 0.35
+      },
+      {
+        "emotion": "joy",
+        "intensity": 0.50
+      },
+      {
+        "emotion": "sadness",
+        "intensity": 0.45
+      }
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.65,
+        "dominant_emotion": "pride",
+        "key_quote": "The state of our Union is strong because our people are strong. And together, we are building a safe, strong, and proud America."
+      },
+      {
+        "segment": "middle",
+        "sentiment": 0.15,
+        "dominant_emotion": "sadness",
+        "key_quote": "Their two teenage daughters — Kayla Cuevas and Nisa Mickens — were close friends on Long Island. But in September 2016, on the eve of Nisa's 16th Birthday, neither of them came home. These two precious girls were brutally murdered while walking together in their hometown."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.70,
+        "dominant_emotion": "hope",
+        "key_quote": "As long as we are proud of who we are, and what we are fighting for, there is nothing we cannot achieve. As long as we have confidence in our values, faith in our citizens, and trust in our God, we will not fail."
+      }
+    ],
+    "most_positive_quote": "This is our new American moment. There has never been a better time to start living the American Dream. So to every citizen watching at home tonight — no matter where you have been, or where you come from, this is your time.",
+    "most_negative_quote": "In 2016, we lost 64,000 Americans to drug overdoses: 174 deaths per day. Seven per hour.",
+    "emotional_arc_summary": "The speech follows a carefully crafted emotional journey: opening with triumphant celebration of economic and policy achievements, descending into dark stories of murdered teenagers and opioid deaths to justify immigration restrictions, then ascending to an inspirational finale about American unity and limitless potential. The arc is designed to earn emotional credibility for policy proposals through tragedy before ending on hope."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "economy and tax reform",
+        "relevance": 0.90,
+        "key_phrases": [
+          "2.4 million new jobs",
+          "biggest tax cuts and reforms in American history",
+          "stock market has smashed one record after another",
+          "African-American unemployment stands at the lowest rate ever"
+        ]
+      },
+      {
+        "topic": "immigration reform",
+        "relevance": 0.95,
+        "key_phrases": [
+          "four pillars of our plan",
+          "path to citizenship for 1.8 million",
+          "build a wall on the Southern border",
+          "end chain migration",
+          "end the visa lottery"
+        ]
+      },
+      {
+        "topic": "national security and military",
+        "relevance": 0.75,
+        "key_phrases": [
+          "end the dangerous defense sequester",
+          "rebuild our nuclear arsenal",
+          "coalition to defeat ISIS has liberated almost 100 percent",
+          "keep open the detention facilities at Guantánamo Bay"
+        ]
+      },
+      {
+        "topic": "opioid crisis",
+        "relevance": 0.65,
+        "key_phrases": [
+          "lost 64,000 Americans to drug overdoses",
+          "get much tougher on drug dealers and pushers",
+          "committed to fighting the drug epidemic"
+        ]
+      },
+      {
+        "topic": "infrastructure",
+        "relevance": 0.60,
+        "key_phrases": [
+          "$1.5 trillion for new infrastructure investment",
+          "gleaming new roads, bridges, highways, railways, and waterways",
+          "streamline the permitting and approval process"
+        ]
+      }
+    ],
+    "unique_topics": [
+      "prison reform and second chances",
+      "right to try experimental treatments",
+      "paid family leave",
+      "Jerusalem recognition as capital of Israel",
+      "vocational schools and workforce development",
+      "prescription drug prices"
+    ],
+    "topic_transitions": "Trump moves systematically through domestic policy (economy, taxes, regulations, infrastructure) before pivoting to immigration using crime victim stories as the emotional bridge. He then transitions from domestic security to foreign policy through terrorism and ISIS, concluding with the North Korea threat. Personal stories of heroes and victims serve as connective tissue between policy areas.",
+    "summary": "The speech comprehensively covers Trump's first-year accomplishments with heavy emphasis on economic gains and the need for immigration reform. The four-pillar immigration framework receives the most detailed policy explanation. Personal stories are strategically deployed to support policy positions, particularly using MS-13 victims to justify border security measures."
+  },
+  "linguistics": {
+    "reading_level": 6.5,
+    "avg_sentence_length": 17.2,
+    "vocabulary_diversity": 0.44,
+    "superlative_count": 52,
+    "superlative_examples": [
+      "biggest tax cuts",
+      "lowest rate ever recorded",
+      "all-time high",
+      "largest increases",
+      "best year",
+      "most important thing",
+      "greatest forces for good",
+      "most controlled country",
+      "worst financial recovery",
+      "most brutal"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 11.2,
+      "we_us_our": 45.8,
+      "they_them_their": 10.3
+    },
+    "filler_phrases": [
+      "very much",
+      "thank you",
+      "I will tell you",
+      "as you know",
+      "frankly",
+      "believe me",
+      "by the way"
+    ],
+    "signature_words": [
+      "great",
+      "incredible",
+      "beautiful",
+      "strong",
+      "tremendous",
+      "disaster",
+      "wonderful",
+      "sad",
+      "terrible"
+    ],
+    "style_summary": "The 2018 State of the Union uses accessible language with a lower reading level than typical presidential addresses, maintaining Trump's conversational style while adhering to the formal occasion. Extremely high use of collective pronouns (we, our) emphasizes unity and shared identity. The superlative count is exceptionally high, reflecting Trump's tendency toward absolutist language and dramatic claims."
+  }
+}

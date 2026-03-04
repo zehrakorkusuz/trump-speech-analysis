@@ -1,0 +1,236 @@
+{
+  "speech_id": "01_campaign_announcement",
+  "rhetoric": {
+    "repetition_phrases": [
+      "We don't have victories anymore",
+      "They kill us",
+      "They beat us all the time",
+      "How stupid are our leaders",
+      "Make America great again",
+      "I love China",
+      "We're going to",
+      "Believe me",
+      "Think of it"
+    ],
+    "us_vs_them_score": 0.85,
+    "in_group_labels": [
+      "Americans",
+      "workers",
+      "the American people",
+      "forgotten men and women",
+      "veterans",
+      "people who want jobs",
+      "true successful people"
+    ],
+    "out_group_labels": [
+      "China",
+      "Mexico",
+      "Japan",
+      "politicians",
+      "lobbyists",
+      "special interests",
+      "illegal immigrants",
+      "ISIS",
+      "Iran",
+      "bad negotiators",
+      "stupid leaders"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "hyperbole",
+        "examples": [
+          "I will be the greatest jobs president that God ever created",
+          "Nobody builds walls better than me",
+          "There's been no crowd like this"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "anaphora",
+        "examples": [
+          "They kill us... They beat us... They're laughing at us",
+          "We don't have... We don't have... We don't have"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "rhetorical questions",
+        "examples": [
+          "How are they going to beat ISIS?",
+          "When was the last time anybody saw us beating China in a trade deal?",
+          "How stupid are our leaders?"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "personal testimony",
+        "examples": [
+          "I beat China all the time",
+          "I'm really rich",
+          "I have so many Web sites"
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 2.3,
+    "call_to_action": [
+      "Make our country great again",
+      "Bring back jobs from China, Mexico, Japan",
+      "Build a great wall on our southern border",
+      "Repeal Obamacare",
+      "Support my campaign for president"
+    ],
+    "enemy_targets": [
+      {
+        "target": "China",
+        "mentions": 24,
+        "framing": "Economic manipulator stealing American jobs and wealth through unfair trade and currency devaluation"
+      },
+      {
+        "target": "Mexico",
+        "mentions": 18,
+        "framing": "Source of illegal immigration, drugs, crime, and unfair economic competition; laughing at American stupidity"
+      },
+      {
+        "target": "Politicians/Political Class",
+        "mentions": 15,
+        "framing": "Incompetent, corrupt, controlled by lobbyists and special interests, all talk and no action"
+      },
+      {
+        "target": "Obama Administration",
+        "mentions": 12,
+        "framing": "Weak negotiator, negative force, presiding over economic disaster and American decline"
+      },
+      {
+        "target": "Illegal Immigrants",
+        "mentions": 8,
+        "framing": "Criminals, rapists, drug dealers sent by Mexico; causing violence and taking American jobs"
+      },
+      {
+        "target": "ISIS",
+        "mentions": 6,
+        "framing": "Terrorist threat that weak politicians cannot defeat"
+      }
+    ],
+    "summary": "This speech establishes a combative us-versus-them framework pitting hardworking Americans against foreign countries and corrupt politicians who are destroying the nation. Trump positions himself as the uniquely qualified outsider who will fight for forgotten Americans and restore national greatness through his business acumen and willingness to confront enemies."
+  },
+  "sentiment": {
+    "overall_sentiment": -0.35,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.75},
+      {"emotion": "fear", "intensity": 0.65},
+      {"emotion": "pride", "intensity": 0.55},
+      {"emotion": "hope", "intensity": 0.45},
+      {"emotion": "contempt", "intensity": 0.80},
+      {"emotion": "joy", "intensity": 0.30},
+      {"emotion": "sadness", "intensity": 0.40}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": -0.15,
+        "dominant_emotion": "contempt",
+        "key_quote": "Our country is in serious trouble. We don't have victories anymore. We used to have victories, but we don't have them."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.45,
+        "dominant_emotion": "anger",
+        "key_quote": "How stupid are our leaders? How stupid are these politicians to allow this to happen? How stupid are they?"
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.10,
+        "dominant_emotion": "hope",
+        "key_quote": "Sadly, the American dream is dead. But if I get elected president I will bring it back bigger and better and stronger than ever before, and we will make America great again."
+      }
+    ],
+    "most_positive_quote": "It can happen. Our country has tremendous potential. We have tremendous people.",
+    "most_negative_quote": "The U.S. has become a dumping ground for everybody else's problems.",
+    "emotional_arc_summary": "The speech begins with dismissive contempt for other candidates, escalates into sustained anger and fear about American decline and foreign exploitation through the middle section, then pivots to cautious hope in the conclusion while maintaining the dark premise that the American dream is dead. The overall tone is overwhelmingly negative about the current state with anger and contempt dominating."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Trade and Economic Competition",
+        "relevance": 0.95,
+        "key_phrases": ["China trade deal", "Mexico economically", "currency manipulation", "jobs going overseas", "NAFTA"]
+      },
+      {
+        "topic": "Immigration",
+        "relevance": 0.85,
+        "key_phrases": ["southern border", "illegal immigrants", "Mexico sends", "build a wall", "border security"]
+      },
+      {
+        "topic": "Jobs and Unemployment",
+        "relevance": 0.80,
+        "key_phrases": ["bring back jobs", "unemployment", "labor participation rate", "greatest jobs president", "manufacturing"]
+      },
+      {
+        "topic": "Political Corruption",
+        "relevance": 0.75,
+        "key_phrases": ["lobbyists", "special interests", "donors", "politicians are controlled", "rigged system"]
+      },
+      {
+        "topic": "Foreign Policy Failures",
+        "relevance": 0.70,
+        "key_phrases": ["Iraq disaster", "ISIS", "Iran deal", "weak negotiators", "$2 trillion in Iraq"]
+      },
+      {
+        "topic": "Obamacare",
+        "relevance": 0.65,
+        "key_phrases": ["big lie Obamacare", "repeal and replace", "costs going up", "deductibles through the roof"]
+      }
+    ],
+    "unique_topics": [
+      "Personal wealth disclosure ($8.7 billion net worth)",
+      "Ford factory moving to Mexico",
+      "Saudi Arabia oil dependence",
+      "The Art of the Deal as qualification",
+      "Real estate development experience",
+      "Nuclear arsenal obsolescence"
+    ],
+    "topic_transitions": "Trump uses a stream-of-consciousness style, jumping between topics with anecdotal connectors. He moves from immigration to trade to ISIS to Obamacare without formal transitions, instead using phrases like 'let me tell you' and personal stories to bridge subjects. The speech circles back repeatedly to core themes of American decline, foreign exploitation, and political incompetence.",
+    "summary": "The speech focuses overwhelmingly on economic and trade grievances with China and Mexico, immigration enforcement, and the incompetence of the political class. Trump uses his business success and wealth as evidence of competence while attacking traditional politicians as controlled by special interests and unable to negotiate effectively for American workers."
+  },
+  "linguistics": {
+    "reading_level": 4.8,
+    "avg_sentence_length": 11.2,
+    "vocabulary_diversity": 0.42,
+    "superlative_count": 47,
+    "superlative_examples": [
+      "the greatest jobs president that God ever created",
+      "the smartest negotiators in the world",
+      "the worst economic deals ever made",
+      "the biggest bank in the world",
+      "the most highly sought after project",
+      "the best courses in the world",
+      "the strongest military"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 8.3,
+      "we_us_our": 12.7,
+      "they_them_their": 9.4
+    },
+    "filler_phrases": [
+      "believe me",
+      "by the way",
+      "think of it",
+      "you know",
+      "I mean",
+      "let me tell you",
+      "folks"
+    ],
+    "signature_words": [
+      "tremendous",
+      "great",
+      "disaster",
+      "stupid",
+      "beautiful",
+      "beating",
+      "winning",
+      "killing"
+    ],
+    "style_summary": "The speech features an extremely simple vocabulary and short, choppy sentences at a 4th-5th grade reading level. Trump relies heavily on superlatives, repetition, and conversational fillers to create an informal, stream-of-consciousness delivery. The extensive use of 'we/us/our' pronouns attempts to build solidarity with the audience while frequent superlatives emphasize extremes and absolutes rather than nuance."
+  }
+}

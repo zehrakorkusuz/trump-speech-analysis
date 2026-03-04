@@ -1,0 +1,339 @@
+{
+  "speech_id": "15_jan6_rally_2021",
+  "rhetoric": {
+    "repetition_phrases": [
+      "We will never",
+      "Fight like hell",
+      "They rigged",
+      "We won",
+      "Fraudulent",
+      "Illegal",
+      "This is the most",
+      "Hundreds of thousands",
+      "Think of that",
+      "You can't"
+    ],
+    "us_vs_them_score": 0.98,
+    "in_group_labels": [
+      "American patriots",
+      "We the people",
+      "Hundreds of thousands of people",
+      "This crowd",
+      "The real people",
+      "People that built this nation",
+      "Strong Republicans",
+      "Courageous leaders",
+      "Our movement"
+    ],
+    "out_group_labels": [
+      "Radical left Democrats",
+      "Fake news media",
+      "Big tech",
+      "Weak Republicans",
+      "RINOs",
+      "Career politicians",
+      "Corrupt Democrat-run cities",
+      "Third party",
+      "China",
+      "Emboldened radical left"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "anaphora",
+        "examples": [
+          "We will never give up. We will never concede.",
+          "We have... We have... We have...",
+          "More than... More than... More than..."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "hyperbole",
+        "examples": [
+          "the most corrupt election in the history, maybe of the world",
+          "the greatest political movement in the history of our country",
+          "hundreds of thousands of people here"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "loaded questions",
+        "examples": [
+          "Does anybody believe that Joe had 80 million votes?",
+          "How come Joe was allowed to give a billion dollars of money to get rid of the prosecutor in Ukraine?",
+          "Where is Hunter?"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "conspiracy building",
+        "examples": [
+          "They rigged an election. They rigged it like they've never rigged an election before.",
+          "This is a criminal enterprise.",
+          "They came from all over the world, actually, but they came from all over our country."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "call and response",
+        "examples": [
+          "Fight for Trump! Fight for Trump!",
+          "We love Trump! We love Trump!",
+          "We love you. We love you."
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "numerical repetition",
+        "examples": [
+          "205,000 more ballots",
+          "8,000 ballots... 14,000 ballots... 10,000 votes... 60,000 ballots...",
+          "36,000 ballots... 22,000 ballots... 11,600 more ballots..."
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 5.2,
+    "call_to_action": [
+      "We will stop the steal",
+      "We will never give up, we will never concede",
+      "Fight like hell",
+      "Walk down to the Capitol",
+      "Give Republicans the kind of pride and boldness that they need",
+      "Peacefully and patriotically make your voices heard",
+      "Primary the weak ones",
+      "Never forget"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Election system/officials",
+        "mentions": 78,
+        "framing": "Rigged, fraudulent, criminal enterprise, most corrupt in history, third-world-level fraud"
+      },
+      {
+        "target": "Weak Republicans",
+        "mentions": 24,
+        "framing": "Pathetic, have no courage, need to be primaried, listen to wrong people, letting country be destroyed"
+      },
+      {
+        "target": "Mike Pence",
+        "mentions": 18,
+        "framing": "Needs to show courage, do the right thing, send votes back to states, or will be disappointing"
+      },
+      {
+        "target": "Media",
+        "mentions": 21,
+        "framing": "Fake news, biggest problem, won't show the crowd, suppresses truth, enemy of the people"
+      },
+      {
+        "target": "Big Tech",
+        "mentions": 12,
+        "framing": "Shadow bans conservatives, breaks the law, should lose Section 230, suppresses speech"
+      },
+      {
+        "target": "State officials (Kemp, Raffensperger)",
+        "mentions": 15,
+        "framing": "Dumbest governor, disaster, 100% corrupt, no clue or maybe with the other side"
+      },
+      {
+        "target": "China",
+        "mentions": 8,
+        "framing": "Caused virus, used pandemic to enable fraud, rigged election"
+      }
+    ],
+    "summary": "Trump's January 6 rally speech is an extended conspiracy narrative alleging massive election fraud across multiple states. He pressures Mike Pence to reject electoral votes, attacks 'weak Republicans,' and urges supporters to march to the Capitol to 'fight like hell' or 'you're not going to have a country anymore,' combining detailed fraud allegations with increasingly urgent calls to action."
+  },
+  "sentiment": {
+    "overall_sentiment": -0.55,
+    "emotions": [
+      {
+        "emotion": "anger",
+        "intensity": 0.95
+      },
+      {
+        "emotion": "fear",
+        "intensity": 0.85
+      },
+      {
+        "emotion": "pride",
+        "intensity": 0.6
+      },
+      {
+        "emotion": "hope",
+        "intensity": 0.2
+      },
+      {
+        "emotion": "contempt",
+        "intensity": 0.9
+      },
+      {
+        "emotion": "joy",
+        "intensity": 0.05
+      },
+      {
+        "emotion": "sadness",
+        "intensity": 0.4
+      }
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": -0.35,
+        "dominant_emotion": "anger",
+        "key_quote": "They rigged an election. They rigged it like they've never rigged an election before. By the way, last night, they didn't do a bad job either, if you notice."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.7,
+        "dominant_emotion": "contempt",
+        "key_quote": "This is a criminal enterprise. This is a criminal enterprise and the press will say, and I'm sure they won't put any of that on there because that's no good, do you ever see, 'While there is no evidence to back President Trump's assertion.'"
+      },
+      {
+        "segment": "closing",
+        "sentiment": -0.45,
+        "dominant_emotion": "anger",
+        "key_quote": "We fight like Hell and if you don't fight like Hell, you're not going to have a country anymore."
+      }
+    ],
+    "most_positive_quote": "With your help over the last four years, we built the greatest political movement in the history of our country and nobody even challenges that.",
+    "most_negative_quote": "This is the most fraudulent thing anybody's... This is a criminal enterprise. This is a criminal enterprise and the press will say, and I'm sure they won't put any of that on there because that's no good, do you ever see, 'While there is no evidence to back President Trump's assertion.'",
+    "emotional_arc_summary": "The speech maintains relentless anger and contempt throughout, with brief moments of pride when describing the movement or crowd size. Fear intensifies as Trump warns the country will be destroyed without action. Unlike typical speeches with emotional variation, this sustains high-intensity negative emotions across its duration, building urgency through accumulated grievances and repeated calls to fight."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Election fraud allegations",
+        "relevance": 0.98,
+        "key_phrases": [
+          "rigged election",
+          "most corrupt election",
+          "criminal enterprise",
+          "stop the steal",
+          "more ballots than voters",
+          "dead people voting",
+          "illegal ballots"
+        ]
+      },
+      {
+        "topic": "State-by-state fraud evidence",
+        "relevance": 0.95,
+        "key_phrases": [
+          "Pennsylvania 205,000 more ballots",
+          "Georgia Fulton County",
+          "Michigan Detroit",
+          "Wisconsin drop boxes",
+          "Arizona non-citizens",
+          "Nevada double votes"
+        ]
+      },
+      {
+        "topic": "Pressure on Mike Pence",
+        "relevance": 0.85,
+        "key_phrases": [
+          "Mike Pence has to come through",
+          "send it back to the States",
+          "I hope Mike has the courage",
+          "do the right thing"
+        ]
+      },
+      {
+        "topic": "Weak Republicans criticism",
+        "relevance": 0.75,
+        "key_phrases": [
+          "weak Republicans",
+          "pathetic Republicans",
+          "primary the hell out of them",
+          "RINOs",
+          "Liz Cheney"
+        ]
+      },
+      {
+        "topic": "Media and Big Tech",
+        "relevance": 0.7,
+        "key_phrases": [
+          "fake news media",
+          "biggest problem we have",
+          "shadow ban",
+          "Section 230",
+          "suppression"
+        ]
+      },
+      {
+        "topic": "Call to march to Capitol",
+        "relevance": 0.65,
+        "key_phrases": [
+          "walk down to the Capitol",
+          "peacefully and patriotically",
+          "fight like hell",
+          "give Republicans pride and boldness",
+          "cheer on our brave senators"
+        ]
+      },
+      {
+        "topic": "Dominion voting machines",
+        "relevance": 0.6,
+        "key_phrases": [
+          "93.67% error rate",
+          "votes were switched",
+          "adjudicate",
+          "third party to disregard the actual ballot"
+        ]
+      }
+    ],
+    "unique_topics": [
+      "Brian Kemp and Stacey Abrams",
+      "Hunter Biden laptop",
+      "Supreme Court disappointment",
+      "Bill Barr changed",
+      "Oprah used to be a friend",
+      "Rudy Giuliani's courage",
+      "Monument protection executive order"
+    ],
+    "topic_transitions": "Trump moves from general fraud claims to detailed state-by-state numerical allegations, then to attacking various enemies (weak Republicans, media, officials), before returning to fraud evidence. He cycles through these topics repetitively, using numerical details to build credibility before attacking those who won't acknowledge the fraud. The speech culminates in the march directive after extensive fraud 'evidence.'",
+    "summary": "The speech is dominated by election fraud allegations with extensive state-specific numerical claims. Trump weaves together fraud evidence, pressure on Pence, attacks on weak Republicans and media, and calls to action. The entire narrative builds toward the march to the Capitol, framed as necessary to save the country from being stolen."
+  },
+  "linguistics": {
+    "reading_level": 4.8,
+    "avg_sentence_length": 13.2,
+    "vocabulary_diversity": 0.38,
+    "superlative_count": 73,
+    "superlative_examples": [
+      "most corrupt election in the history, maybe of the world",
+      "greatest political movement in the history of our country",
+      "most fraudulent thing anybody's",
+      "biggest problem we have",
+      "most important word",
+      "most amazing sight",
+      "most courageous members"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 9.8,
+      "we_us_our": 28.3,
+      "they_them_their": 18.5
+    },
+    "filler_phrases": [
+      "Think of that",
+      "You know what",
+      "By the way",
+      "I mean",
+      "Look at",
+      "Right?",
+      "Okay?",
+      "So"
+    ],
+    "signature_words": [
+      "rigged",
+      "fraudulent",
+      "illegal",
+      "corrupt",
+      "weak",
+      "pathetic",
+      "fight",
+      "incredible",
+      "amazing",
+      "disgrace",
+      "disaster"
+    ],
+    "style_summary": "This speech shows Trump's most combative and conspiratorial style, with extremely low reading level and very short sentences. Extensive use of 'we/us/our' pronouns creates collective identity with the crowd, while high 'they/them' usage emphasizes enemies. Repetitive numerical claims attempt to create factual authority, but the stream-of-consciousness delivery, frequent tangents, and heavy use of filler phrases maintain his characteristic informal, rally-style rhetoric even while making serious allegations."
+  }
+}

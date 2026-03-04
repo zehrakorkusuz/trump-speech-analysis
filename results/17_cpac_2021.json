@@ -1,0 +1,227 @@
+{
+  "speech_id": "17_cpac_2021",
+  "rhetoric": {
+    "repetition_phrases": [
+      "We will win",
+      "Never been anything like it",
+      "America first",
+      "Fake news",
+      "Cancel culture",
+      "They knew that",
+      "Think of it",
+      "It's a disaster",
+      "We have the Republican party"
+    ],
+    "us_vs_them_score": 0.9,
+    "in_group_labels": [
+      "Republicans",
+      "Conservatives",
+      "Patriots",
+      "CPAC",
+      "The movement",
+      "Hardworking Americans",
+      "You",
+      "We"
+    ],
+    "out_group_labels": [
+      "Radical Democrats",
+      "Biden administration",
+      "Fake news media",
+      "Big tech",
+      "RINOs",
+      "The establishment",
+      "Washington DC",
+      "Radical left"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "Anaphora",
+        "examples": [
+          "We will be victorious. And America will be stronger and greater than ever before.",
+          "We will save and strengthen America. And we will fight the onslaught of radicalism"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Hyperbole",
+        "examples": [
+          "There's never been a journey like it. There's never been a journey so successful.",
+          "the greatest movement in the history of our country by far"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Tricolon",
+        "examples": [
+          "Democrats are vicious, they're smart, and they do one thing.",
+          "We're tougher than they are. We're stronger than they are."
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "Direct address",
+        "examples": [
+          "Do you miss me yet? Do you miss me yet?",
+          "Remember they used to say, he's going to start a brand new party."
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 1.8,
+    "call_to_action": [
+      "Fight right by your side",
+      "Stand up to the radical Democrats",
+      "Pass comprehensive election reforms",
+      "Break up big tech monopolies",
+      "Elect strong, tough and smart Republican leaders",
+      "Vote in the midterms"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Joe Biden",
+        "mentions": 47,
+        "framing": "Incompetent, destructive, anti-American, selling out to China and other nations"
+      },
+      {
+        "target": "Democrats/Radical left",
+        "mentions": 62,
+        "framing": "Corrupt, vicious, destroying country with open borders, election fraud, cancel culture"
+      },
+      {
+        "target": "Fake news media",
+        "mentions": 18,
+        "framing": "Dishonest, refusing to report truth, protecting Democrats"
+      },
+      {
+        "target": "Big tech",
+        "mentions": 12,
+        "framing": "Censoring conservatives, monopolistic, threatening free speech"
+      },
+      {
+        "target": "RINOs",
+        "mentions": 15,
+        "framing": "Named individuals like Romney, Cheney, Sasse as traitors to party and movement"
+      }
+    ],
+    "summary": "Trump frames CPAC 2021 as the beginning of a comeback movement, establishing a stark us-versus-them narrative where patriotic conservatives must fight against a Biden administration destroying America. He portrays himself as the persecuted leader of an unprecedented movement, emphasizing election grievances while rallying supporters for future political battles with apocalyptic urgency about threats to borders, elections, and freedom."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.15,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.82},
+      {"emotion": "fear", "intensity": 0.71},
+      {"emotion": "pride", "intensity": 0.68},
+      {"emotion": "hope", "intensity": 0.52},
+      {"emotion": "contempt", "intensity": 0.88},
+      {"emotion": "joy", "intensity": 0.38},
+      {"emotion": "sadness", "intensity": 0.29}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.55,
+        "dominant_emotion": "pride",
+        "key_quote": "I stand before you today to declare that the incredible journey we've begun together, we went through a journey like nobody else. There's never been a journey like it."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.35,
+        "dominant_emotion": "anger",
+        "key_quote": "Joe Biden has had the most disastrous first month of any president in modern history. That's true. Already the Biden administration has proven that they are anti jobs, anti-family, anti borders, anti energy, anti-women, and anti science."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.42,
+        "dominant_emotion": "hope",
+        "key_quote": "Together, we will lead America to new heights of victory and success. We will not be deterred. We will persist, and we will prevail."
+      }
+    ],
+    "most_positive_quote": "There's love in the room. There's great love in the room. You see outside the streets. I mean, there's such love. The flags. Amazing.",
+    "most_negative_quote": "This election was rigged, and the Supreme Court and other courts didn't want to do anything about it. They didn't have the courage, the Supreme Court. They didn't have the courage to act, but instead, used process and lack of standing.",
+    "emotional_arc_summary": "The speech oscillates between defiant pride in past achievements and seething anger at perceived injustices. Trump opens with triumphant optimism about his movement, descends into extended grievances about election fraud and Biden's failures, then closes with renewed determination. The dominant emotional tone is combative indignation mixed with nostalgic pride."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Election fraud/integrity",
+        "relevance": 0.95,
+        "key_phrases": ["rigged election", "illegal changes", "Supreme Court", "no standing", "ballots", "voter ID"]
+      },
+      {
+        "topic": "Border security/immigration",
+        "relevance": 0.92,
+        "key_phrases": ["southern border", "illegal aliens", "the wall", "catch and release", "remain in Mexico", "invasion"]
+      },
+      {
+        "topic": "Biden administration failures",
+        "relevance": 0.88,
+        "key_phrases": ["disastrous", "worst president", "destroying America", "incompetent", "radical left"]
+      },
+      {
+        "topic": "Republican party unity",
+        "relevance": 0.75,
+        "key_phrases": ["not starting new party", "unite and be stronger", "RINOs", "America first Republicans"]
+      },
+      {
+        "topic": "Trump achievements",
+        "relevance": 0.71,
+        "key_phrases": ["greatest economy", "vaccine", "energy independence", "tax cuts", "defeated ISIS"]
+      },
+      {
+        "topic": "Cancel culture/censorship",
+        "relevance": 0.68,
+        "key_phrases": ["big tech", "section 230", "free speech", "political correctness", "silenced"]
+      }
+    ],
+    "unique_topics": [
+      "Rush Limbaugh tribute",
+      "School reopenings and teacher's unions",
+      "World Health Organization withdrawal",
+      "MS-13 deportations",
+      "Women's sports and biological males"
+    ],
+    "topic_transitions": "Trump moves fluidly between grievances and achievements, often pivoting from praising his own record to attacking Biden's reversals. He uses audience responses to extend certain topics, particularly election fraud. Transitions are associative rather than linear, jumping from immigration to trade to energy based on thematic connections about American sovereignty and strength.",
+    "summary": "The speech is dominated by election grievances and border security, with Trump positioning Biden's first month as a comprehensive reversal of his successful policies. He weaves together culture war issues, big tech censorship, and Republican party dynamics while constantly returning to the theme that America is under siege and only his movement can save it."
+  },
+  "linguistics": {
+    "reading_level": 5.8,
+    "avg_sentence_length": 12.4,
+    "vocabulary_diversity": 0.42,
+    "superlative_count": 87,
+    "superlative_examples": [
+      "never been anything like it",
+      "greatest economy in the history of the world",
+      "most disastrous first month",
+      "strongest border in US history",
+      "most secure border",
+      "worst trade deal ever made",
+      "most corrupt forces"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 8.2,
+      "we_us_our": 24.6,
+      "they_them_their": 15.3
+    },
+    "filler_phrases": [
+      "you know",
+      "think about it",
+      "believe me",
+      "I will tell you",
+      "frankly",
+      "actually",
+      "by the way",
+      "think of it"
+    ],
+    "signature_words": [
+      "tremendous",
+      "incredible",
+      "beautiful",
+      "disaster",
+      "fake",
+      "radical",
+      "rigged",
+      "corrupt"
+    ],
+    "style_summary": "Trump employs conversational, repetitive language with elementary vocabulary and short declarative sentences. His speaking style mimics stream-of-consciousness, frequently interrupting his own thoughts with asides, parentheticals, and direct addresses to the audience. Heavy use of superlatives and absolutes creates dramatic effect, while extensive repetition reinforces key messages through emphasis rather than elaboration."
+  }
+}

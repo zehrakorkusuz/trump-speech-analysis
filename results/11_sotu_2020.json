@@ -1,0 +1,202 @@
+{
+  "speech_id": "11_sotu_2020",
+  "rhetoric": {
+    "repetition_phrases": [
+      "the state of our Union is stronger than ever before",
+      "all-time low",
+      "record number",
+      "blue-collar boom",
+      "never apologize for advancing America's interests",
+      "American workers"
+    ],
+    "us_vs_them_score": 0.85,
+    "in_group_labels": [
+      "American people",
+      "American workers",
+      "American families",
+      "American patriots",
+      "our citizens",
+      "law-abiding Americans"
+    ],
+    "out_group_labels": [
+      "illegal aliens",
+      "criminal aliens",
+      "radical left",
+      "socialists",
+      "Democrats",
+      "sanctuary cities",
+      "Maduro regime"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "statistical repetition",
+        "examples": [
+          "7 million new jobs",
+          "lowest unemployment in over half a century",
+          "70 percent stock market increase",
+          "12,000 new factories"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "personal testimony",
+        "examples": [
+          "Tony Rankins addiction recovery",
+          "Janiyah Davis school choice",
+          "Ellie Schneider premature baby",
+          "Kayla Mueller ISIS victim"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "dramatic reveals",
+        "examples": [
+          "Opportunity scholarship announcement for Janiyah",
+          "Sergeant Williams surprise homecoming",
+          "Presidential Medal of Freedom to Rush Limbaugh"
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 0.7,
+    "call_to_action": [
+      "never let socialism destroy American health care",
+      "stand with me and pass legislation to prohibit free Government health care for illegal aliens",
+      "pass legislation finally banning the late-term abortion of babies",
+      "choose freedom over socialism"
+    ],
+    "enemy_targets": [
+      {
+        "target": "socialism",
+        "mentions": 8,
+        "framing": "destroys nations, threatens healthcare, radical takeover"
+      },
+      {
+        "target": "sanctuary cities",
+        "mentions": 7,
+        "framing": "release dangerous criminals who rape and murder Americans"
+      },
+      {
+        "target": "Iran and Soleimani",
+        "mentions": 6,
+        "framing": "world's leading state sponsor of terror, butcher, killed American soldiers"
+      },
+      {
+        "target": "radical left Democrats",
+        "mentions": 12,
+        "framing": "want to take away healthcare, raise taxes, abolish borders"
+      }
+    ],
+    "summary": "Trump delivers an aggressively partisan SOTU framing the election as a choice between American greatness and socialist destruction. He weaponizes personal stories of crime victims and heroes to attack sanctuary cities and illegal immigration while celebrating economic achievements. The rhetoric is highly divisive, explicitly attacking Democrats and positioning himself as the sole defender of American values against radical threats."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.55,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.5},
+      {"emotion": "fear", "intensity": 0.45},
+      {"emotion": "pride", "intensity": 0.85},
+      {"emotion": "hope", "intensity": 0.65},
+      {"emotion": "contempt", "intensity": 0.65},
+      {"emotion": "joy", "intensity": 0.5},
+      {"emotion": "sadness", "intensity": 0.25}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.85,
+        "dominant_emotion": "pride",
+        "key_quote": "Three years ago, we launched the great American comeback. Tonight, I stand before you to share the incredible results. Jobs are booming, incomes are soaring, poverty is plummeting, confidence is surging, and our country is thriving and highly respected again."
+      },
+      {
+        "segment": "middle",
+        "sentiment": 0.15,
+        "dominant_emotion": "anger",
+        "key_quote": "Just 29 days ago, a criminal alien freed by the sanctuary city of New York was charged with the brutal rape and murder of a 92-year-old woman. If the city had honored ICE's detainer request, his victim would still be alive today."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.75,
+        "dominant_emotion": "pride",
+        "key_quote": "This is our glorious and magnificent inheritance. We are Americans. We are pioneers. We are the pathfinders. We settled the New World, we built the modern world, and we changed history forever."
+      }
+    ],
+    "most_positive_quote": "This Nation is our canvas, and this country is our masterpiece. We look at tomorrow and see unlimited frontiers just waiting to be explored. Our most thrilling achievements are not yet known.",
+    "most_negative_quote": "In December 2018, California police detained an illegal alien with five prior arrests, including convictions for robbery and assault. Days later, the criminal alien went on a gruesome spree of deadly violence.",
+    "emotional_arc_summary": "The speech begins with triumphant celebration of economic achievements, pivots sharply to anger and fear in the middle sections focused on crime and immigration, then returns to soaring patriotic rhetoric at the end. The emotional journey is more volatile than the 2019 SOTU, with stronger contrasts between pride and contempt, reflecting the impeachment context and election year."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "economic achievements",
+        "relevance": 0.9,
+        "key_phrases": ["7 million new jobs", "blue-collar boom", "stock markets soared 70 percent", "lowest unemployment"]
+      },
+      {
+        "topic": "immigration and border security",
+        "relevance": 0.85,
+        "key_phrases": ["sanctuary cities", "illegal aliens", "border wall", "ICE", "75 percent reduction in crossings"]
+      },
+      {
+        "topic": "anti-socialism",
+        "relevance": 0.75,
+        "key_phrases": ["socialism destroys nations", "Venezuela", "socialist takeover of healthcare", "Maduro regime"]
+      },
+      {
+        "topic": "trade deals",
+        "relevance": 0.7,
+        "key_phrases": ["USMCA", "China trade deal", "NAFTA replacement"]
+      },
+      {
+        "topic": "military strength and foreign policy",
+        "relevance": 0.65,
+        "key_phrases": ["Space Force", "2.2 trillion military", "ISIS destroyed", "Soleimani killed", "al-Baghdadi"]
+      }
+    ],
+    "unique_topics": [
+      "Rush Limbaugh Medal of Freedom",
+      "Juan Guaidó recognition as Venezuela president",
+      "premature baby Ellie Schneider",
+      "Kayla Mueller and ISIS",
+      "school choice and Janiyah Davis",
+      "Charles McGee Tuskegee Airman promotion"
+    ],
+    "topic_transitions": "Trump moves rapidly between topics, using personal stories as bridges. He transitions from economic data to trade policy, then pivots sharply to immigration and crime, before moving to healthcare, education, and military policy. The structure is less organized than 2019, with more abrupt shifts reflecting the campaign-style delivery and multiple dramatic moments.",
+    "summary": "The speech heavily emphasizes economic success and uses it as proof of Trump's competence while framing Democrats and socialism as existential threats. Immigration remains a major focus but shares time with anti-socialist rhetoric. Personal stories are weaponized more aggressively than in 2019, creating emotional peaks that serve political arguments. The overall message is triumphalist but combative."
+  },
+  "linguistics": {
+    "reading_level": 6.5,
+    "avg_sentence_length": 17.2,
+    "vocabulary_diversity": 0.61,
+    "superlative_count": 58,
+    "superlative_examples": [
+      "best it has ever been",
+      "most powerful on earth",
+      "stronger than ever before",
+      "greatest economic year",
+      "most exceptional republic",
+      "lowest levels in history"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 15.8,
+      "we_us_our": 38.7,
+      "they_them_their": 14.2
+    },
+    "filler_phrases": [
+      "thank you",
+      "incredible",
+      "by the way",
+      "think of it",
+      "believe me"
+    ],
+    "signature_words": [
+      "incredible",
+      "beautiful",
+      "great",
+      "tremendous",
+      "record",
+      "historic",
+      "unprecedented"
+    ],
+    "style_summary": "The speech uses accessible sixth-grade level language with heavy superlative usage, setting a record even for Trump. First-person pronouns are significantly higher than 2019, reflecting the more personal and combative tone. Sentences remain short and punchy. The vocabulary diversity is lower, with intense repetition of 'great,' 'incredible,' and statistical claims. The style balances formal SOTU expectations with campaign rally energy."
+  }
+}

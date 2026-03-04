@@ -1,0 +1,265 @@
+{
+  "speech_id": "08_helsinki_2018",
+  "rhetoric": {
+    "repetition_phrases": [
+      "I believe",
+      "I think",
+      "our relationship",
+      "the server",
+      "no collusion",
+      "President Putin",
+      "both countries",
+      "they said"
+    ],
+    "us_vs_them_score": 0.25,
+    "in_group_labels": [
+      "the United States",
+      "Russia",
+      "both countries",
+      "our two countries",
+      "American people",
+      "our allies"
+    ],
+    "out_group_labels": [
+      "the probe",
+      "the Mueller investigation",
+      "Democrats",
+      "partisan critics",
+      "the media",
+      "radical Islamic terrorism",
+      "ISIS"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "defensive repetition",
+        "examples": [
+          "no collusion... zero collusion... There was no collusion",
+          "Where is the server? I want to know, where is the server?"
+        ],
+        "frequency": "very high"
+      },
+      {
+        "device": "deflection",
+        "examples": [
+          "What happened to Hillary Clinton's emails? Thirty-three thousand emails gone",
+          "Why haven't they taken the server?",
+          "the probe is a disaster for our country"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "false equivalence",
+        "examples": [
+          "I hold both countries responsible",
+          "I have confidence in both parties"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "appeals to cooperation",
+        "examples": [
+          "productive dialogue is not only good for the United States and good for Russia, but it is good for the world",
+          "we have taken the first steps toward a brighter future"
+        ],
+        "frequency": "medium"
+      }
+    ],
+    "fear_hope_ratio": 0.55,
+    "call_to_action": [
+      "pursue cooperation with Russia",
+      "fight terrorism together",
+      "denuclearize North Korea",
+      "pressure Iran",
+      "de-escalate Syria conflict",
+      "reject partisan politics",
+      "pursue peace over politics"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Mueller probe/investigation",
+        "mentions": 12,
+        "framing": "disaster for our country, kept us apart and separated, a witch hunt, rigged system"
+      },
+      {
+        "target": "Democrats",
+        "mentions": 3,
+        "framing": "want to do nothing but resist and obstruct, lost election they should have won"
+      },
+      {
+        "target": "partisan critics and media",
+        "mentions": 4,
+        "framing": "trying to appease them would accomplish nothing, futile political resistance"
+      },
+      {
+        "target": "Hillary Clinton",
+        "mentions": 5,
+        "framing": "33,000 missing emails, beat her easily, Democrats' excuse for losing"
+      },
+      {
+        "target": "ISIS/terrorism",
+        "mentions": 3,
+        "framing": "scourge, global menace, just about eradicated in the area"
+      }
+    ],
+    "summary": "Trump's Helsinki remarks are notable for their defensive posture regarding Russian election interference and unusual equivalence drawn between the U.S. and Russia. The rhetoric prioritizes cooperation with Putin over accountability, with Trump's main adversaries framed as domestic political opponents rather than the foreign power accused of interference. The speech represents a dramatic departure from traditional American foreign policy messaging."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.05,
+    "emotions": [
+      {
+        "emotion": "anger",
+        "intensity": 0.60
+      },
+      {
+        "emotion": "fear",
+        "intensity": 0.45
+      },
+      {
+        "emotion": "pride",
+        "intensity": 0.30
+      },
+      {
+        "emotion": "hope",
+        "intensity": 0.40
+      },
+      {
+        "emotion": "contempt",
+        "intensity": 0.55
+      },
+      {
+        "emotion": "joy",
+        "intensity": 0.15
+      },
+      {
+        "emotion": "sadness",
+        "intensity": 0.25
+      }
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.35,
+        "dominant_emotion": "hope",
+        "key_quote": "Our relationship has never been worse than it is now. However, that changed as of about four hours ago. I really believe that. Nothing would be easier politically than to refuse to meet, to refuse to engage."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.15,
+        "dominant_emotion": "anger",
+        "key_quote": "I think that the probe is a disaster for our country. I think it's kept us apart. It's kept us separated. There was no collusion at all. Everybody knows it."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.15,
+        "dominant_emotion": "contempt",
+        "key_quote": "My people came to me — Dan Coats came to me and some others — they said they think it's Russia. I have President Putin; he just said it's not Russia. I will say this: I don't see any reason why it would be."
+      }
+    ],
+    "most_positive_quote": "I would rather take a political risk in pursuit of peace than to risk peace in pursuit of politics. As President, I will always put what is best for America and what is best for the American people.",
+    "most_negative_quote": "I think that the probe is a disaster for our country. I think it's kept us apart. It's kept us separated. There was no collusion at all.",
+    "emotional_arc_summary": "The press conference begins with cautious optimism about improved U.S.-Russia relations, but quickly becomes defensive and combative when addressing election interference. Trump's emotions are dominated by anger toward the Mueller investigation and contempt for his domestic critics rather than concern about Russian actions. The overall tone is uncomfortable and inconsistent, reflecting the controversial nature of the event."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "election interference and Mueller probe",
+        "relevance": 0.95,
+        "key_phrases": [
+          "no collusion",
+          "where is the server",
+          "I don't see any reason why it would be",
+          "President Putin was extremely strong and powerful in his denial",
+          "zero collusion"
+        ]
+      },
+      {
+        "topic": "U.S.-Russia relationship",
+        "relevance": 0.85,
+        "key_phrases": [
+          "our relationship has never been worse",
+          "that changed as of about four hours ago",
+          "productive dialogue",
+          "open new pathways toward peace and stability"
+        ]
+      },
+      {
+        "topic": "nuclear proliferation",
+        "relevance": 0.65,
+        "key_phrases": [
+          "one of the most critical challenges facing humanity",
+          "denuclearization of North Korea",
+          "90 percent of nuclear power between the two countries"
+        ]
+      },
+      {
+        "topic": "terrorism and Syria",
+        "relevance": 0.60,
+        "key_phrases": [
+          "scourge of radical Islamic terrorism",
+          "crisis in Syria",
+          "cooperation has potential to save hundreds of thousands of lives",
+          "just about eradicated ISIS in the area"
+        ]
+      },
+      {
+        "topic": "Iran",
+        "relevance": 0.45,
+        "key_phrases": [
+          "placing pressure on Iran",
+          "halt its nuclear ambitions",
+          "will not allow Iran to benefit from campaign against ISIS"
+        ]
+      }
+    ],
+    "unique_topics": [
+      "Helsinki as venue",
+      "World Cup congratulations to Russia",
+      "American diplomacy tradition",
+      "Bill Browder and $400 million claim",
+      "DNC server and Pakistani IT worker",
+      "Peter Strzok testimony"
+    ],
+    "topic_transitions": "Trump begins with diplomatic pleasantries about the summit and cooperation opportunities, but the press conference is quickly derailed by questions about election interference. He struggles to transition away from defensive talking points about 'no collusion' back to substantive policy discussions. The topics feel disjointed rather than flowing naturally, reflecting the chaotic nature of the event.",
+    "summary": "The Helsinki press conference is dominated by Trump's controversial response to election interference questions, overshadowing substantive discussions of cooperation on Syria, North Korea, and terrorism. Trump's equivalence between Putin's denials and U.S. intelligence conclusions became the defining moment, with domestic political grievances taking precedence over foreign policy objectives."
+  },
+  "linguistics": {
+    "reading_level": 5.8,
+    "avg_sentence_length": 15.3,
+    "vocabulary_diversity": 0.38,
+    "superlative_count": 18,
+    "superlative_examples": [
+      "never been worse",
+      "one of the best ever",
+      "most critical challenges",
+      "best for America",
+      "extremely strong and powerful",
+      "incredible offer",
+      "better time"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 24.5,
+      "we_us_our": 18.2,
+      "they_them_their": 14.8
+    },
+    "filler_phrases": [
+      "I will tell you",
+      "I really believe",
+      "frankly",
+      "as you know",
+      "by the way",
+      "thank you very much",
+      "I think"
+    ],
+    "signature_words": [
+      "great",
+      "incredible",
+      "disaster",
+      "witch hunt",
+      "tremendous",
+      "fantastic",
+      "beautiful",
+      "ridiculous"
+    ],
+    "style_summary": "The Helsinki press conference shows Trump at his most informal and defensive. The very high first-person pronoun usage reflects the personal nature of his grievances about the Mueller investigation. The reading level is notably lower than his prepared speeches, with rambling sentence structure and repetitive defensive phrases. The conversational, improvisational style lacks the rhetorical polish of formal addresses."
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "speech_id": "19_rnc_acceptance_2024",
+  "rhetoric": {
+    "repetition_phrases": [
+      "We will",
+      "Never before",
+      "Greatest ever",
+      "Fight, fight, fight",
+      "I felt that",
+      "Together we will",
+      "Think of it",
+      "By the way",
+      "Can you believe"
+    ],
+    "us_vs_them_score": 0.72,
+    "in_group_labels": [
+      "Americans",
+      "Fellow citizens",
+      "Patriots",
+      "Republicans",
+      "One nation",
+      "We the people",
+      "Our movement",
+      "Working families"
+    ],
+    "out_group_labels": [
+      "Radical Democrats",
+      "Biden administration",
+      "Illegal aliens",
+      "Foreign enemies",
+      "Criminals",
+      "Corrupt establishment",
+      "Woke forces"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "Narrative/Storytelling",
+        "examples": [
+          "The assassin's bullet came within a quarter of an inch of taking my life. So many people have asked me what happened.",
+          "I heard a loud whizzing sound and felt something hit me really, really hard. On my right ear."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Religious imagery",
+        "examples": [
+          "I felt that I had God on my side.",
+          "I stand before you this evening only by the grace of almighty God.",
+          "I was saved by God to make America great again."
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "Unity appeals",
+        "examples": [
+          "I am running to be president for all of America, not half of America",
+          "The discord and division in our society must be healed.",
+          "We are all fellow citizens — we are one nation under God"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "Anaphora",
+        "examples": [
+          "We will not break. We will not bend. We will not back down",
+          "We're going to make it powerful again. We're going to make it wealthy again. We're going to make it strong again."
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 1.1,
+    "call_to_action": [
+      "Vote for Trump-Vance ticket",
+      "Unite the country",
+      "Support Herschel Walker in Georgia",
+      "Get out and vote in November",
+      "Join the movement for renewal",
+      "Heal divisions and move forward together"
+    ],
+    "enemy_targets": [
+      {
+        "target": "Biden/Current administration",
+        "mentions": 52,
+        "framing": "Incompetent, weak, causing inflation, illegal immigration crisis, leading to World War III, destroying America"
+      },
+      {
+        "target": "Illegal immigrants",
+        "mentions": 38,
+        "framing": "Invading country, criminals from prisons and mental institutions, taking jobs, dangerous to communities"
+      },
+      {
+        "target": "Foreign adversaries",
+        "mentions": 24,
+        "framing": "China, Russia, Iran emboldened by weak leadership, threatening American interests"
+      },
+      {
+        "target": "Radical Democrats",
+        "mentions": 19,
+        "framing": "Weaponizing justice, demonizing opponents, destroying democracy, extreme policies"
+      }
+    ],
+    "summary": "Trump's RNC acceptance speech is uniquely shaped by the assassination attempt, opening with a detailed, almost reverent recounting that establishes divine providence and martyrdom themes. He pivots to unity messaging more explicitly than typical speeches, though still maintaining strong criticisms of Biden's failures. The speech balances personal narrative with policy grievances, using the shooting as evidence of both persecution and destiny while calling for national healing."
+  },
+  "sentiment": {
+    "overall_sentiment": 0.22,
+    "emotions": [
+      {"emotion": "anger", "intensity": 0.58},
+      {"emotion": "fear", "intensity": 0.52},
+      {"emotion": "pride", "intensity": 0.79},
+      {"emotion": "hope", "intensity": 0.71},
+      {"emotion": "contempt", "intensity": 0.61},
+      {"emotion": "joy", "intensity": 0.48},
+      {"emotion": "sadness", "intensity": 0.44}
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.38,
+        "dominant_emotion": "sadness",
+        "key_quote": "As you already know, the assassin's bullet came within a quarter of an inch of taking my life. So many people have asked me what happened. Tell us what happened, please. And therefore, I will tell you exactly what happened, and you'll never hear it from me a second time, because it's actually too painful to tell."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.28,
+        "dominant_emotion": "anger",
+        "key_quote": "We have an inflation crisis that is making life unaffordable, ravaging the incomes of working and low-income families, and crushing, just simply crushing our people like never before. They've never seen anything like it."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.72,
+        "dominant_emotion": "hope",
+        "key_quote": "Together, we will save this country, we will restore the republic, and we will usher in the rich and wonderful tomorrows that our people so truly deserve. America's future will be bigger, better, bolder, brighter, happier, stronger, freer, greater and more united than ever before."
+      }
+    ],
+    "most_positive_quote": "I am running to be president for all of America, not half of America, because there is no victory in winning for half of America. So tonight, with faith and devotion, I proudly accept your nomination for president of the United States.",
+    "most_negative_quote": "We are indeed a nation in decline. We have an inflation crisis that is making life unaffordable, ravaging the incomes of working and low-income families, and crushing, just simply crushing our people like never before.",
+    "emotional_arc_summary": "The speech opens with solemn, almost spiritual reflection on the assassination attempt, creating vulnerability and gravity. It transitions through anger at current conditions and policy failures, then builds to triumphant, hopeful conclusions about America's destiny. The emotional range is broader than typical Trump speeches, with genuine moments of gratitude and calls for unity tempering his usual combative tone."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "Assassination attempt narrative",
+        "relevance": 0.96,
+        "key_phrases": ["bullet", "quarter of an inch", "God on my side", "grace of almighty God", "saved for a reason", "fight fight fight"]
+      },
+      {
+        "topic": "Unity and healing",
+        "relevance": 0.78,
+        "key_phrases": ["discord and division must be healed", "one nation under God", "president for all of America", "fellow citizens"]
+      },
+      {
+        "topic": "Inflation and economic crisis",
+        "relevance": 0.87,
+        "key_phrases": ["inflation crisis", "unaffordable", "crushing people", "highest in 50 years", "groceries up 57 percent"]
+      },
+      {
+        "topic": "Border and immigration",
+        "relevance": 0.89,
+        "key_phrases": ["illegal immigration crisis", "southern border", "invasion", "millions pouring in", "criminals", "finish the wall"]
+      },
+      {
+        "topic": "Foreign policy and wars",
+        "relevance": 0.81,
+        "key_phrases": ["World War III", "Russia and Ukraine", "Israel attack", "Afghanistan disaster", "no wars under Trump", "peace through strength"]
+      },
+      {
+        "topic": "Trump's first term achievements",
+        "relevance": 0.72,
+        "key_phrases": ["greatest economy", "energy independent", "defeated ISIS", "no wars", "strongest border ever"]
+      }
+    ],
+    "unique_topics": [
+      "Corey Comperatore tribute and fundraising",
+      "J.D. Vance as running mate",
+      "No tax on tips proposal",
+      "Iron Dome for America",
+      "Chart that saved his life",
+      "Franklin Graham's note about foul language"
+    ],
+    "topic_transitions": "Trump uses the assassination attempt as the organizing principle, transitioning from that narrative to broader themes of resilience and destiny. He moves between personal stories (the shooting, rally attendees, family) and policy critiques, using anecdotes as bridges. The unity theme appears throughout but doesn't fully displace his typical grievance-based arguments about Biden's failures.",
+    "summary": "This acceptance speech is uniquely shaped by proximity to the assassination attempt, with Trump devoting unprecedented time to personal narrative and explicitly calling for unity. However, traditional campaign themes dominate the middle sections: inflation destroying families, borders being invaded, foreign policy weakness, and the need to restore American greatness. The speech attempts to balance martyrdom narrative with standard Republican convention messaging."
+  },
+  "linguistics": {
+    "reading_level": 5.4,
+    "avg_sentence_length": 11.8,
+    "vocabulary_diversity": 0.44,
+    "superlative_count": 134,
+    "superlative_examples": [
+      "greatest economy in the history of the world",
+      "most secure border ever",
+      "worst humiliation in history",
+      "biggest movement in history",
+      "most organized, best run convention",
+      "greatest years in American history",
+      "most incredible"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 14.2,
+      "we_us_our": 21.8,
+      "they_them_their": 12.6
+    },
+    "filler_phrases": [
+      "by the way",
+      "you know",
+      "think of it",
+      "frankly",
+      "actually",
+      "I will tell you",
+      "believe me",
+      "to be honest"
+    ],
+    "signature_words": [
+      "incredible",
+      "beautiful",
+      "tremendous",
+      "great",
+      "horrible",
+      "disaster",
+      "crazy",
+      "fantastic"
+    ],
+    "style_summary": "This speech shows Trump at his most personal and narrative-driven, with the assassination account told in cinematic detail using simple, direct language. He maintains conversational style with frequent asides, acknowledgments of crowd and guests, and spontaneous commentary. The reading level remains elementary despite formal occasion, with short sentences, basic vocabulary, and repetitive structure creating accessibility and emphasis through rhythm rather than complexity."
+  }
+}

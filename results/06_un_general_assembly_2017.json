@@ -1,0 +1,272 @@
+{
+  "speech_id": "06_un_general_assembly_2017",
+  "rhetoric": {
+    "repetition_phrases": [
+      "sovereignty",
+      "strong, sovereign nations",
+      "we will",
+      "our people",
+      "the United States",
+      "rogue regimes",
+      "if we",
+      "patriotism"
+    ],
+    "us_vs_them_score": 0.78,
+    "in_group_labels": [
+      "sovereign nations",
+      "patriots",
+      "responsible leaders",
+      "free nations",
+      "decent people and nations",
+      "our allies",
+      "American people",
+      "defenders of sovereignty"
+    ],
+    "out_group_labels": [
+      "rogue regimes",
+      "terrorists and extremists",
+      "depraved regime in North Korea",
+      "Rocket Man",
+      "corrupt dictatorship in Iran",
+      "socialist dictatorship",
+      "wicked few",
+      "enemies of humanity"
+    ],
+    "rhetorical_devices": [
+      {
+        "device": "anaphora",
+        "examples": [
+          "Strong, sovereign nations... Strong, sovereign nations... Strong, sovereign nations...",
+          "We want... We want... We want..."
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "antithesis",
+        "examples": [
+          "cooperation and commerce... not enemies to conquer",
+          "guided by outcomes, not ideology",
+          "diplomacy and engagement is preferable to conflict and hostility"
+        ],
+        "frequency": "high"
+      },
+      {
+        "device": "rhetorical questions",
+        "examples": [
+          "Are we still patriots?",
+          "Do we love our nations enough to protect their sovereignty?",
+          "Are we up to the task?"
+        ],
+        "frequency": "medium"
+      },
+      {
+        "device": "vivid imagery",
+        "examples": [
+          "Rocket Man is on a suicide mission",
+          "we will have no choice but to totally destroy North Korea",
+          "forces of destruction only gather power and strength"
+        ],
+        "frequency": "high"
+      }
+    ],
+    "fear_hope_ratio": 1.35,
+    "call_to_action": [
+      "protect sovereignty",
+      "isolate North Korea",
+      "confront Iran",
+      "reject socialism",
+      "restore Venezuela's democracy",
+      "defeat terrorism",
+      "embrace patriotism",
+      "defend national interests"
+    ],
+    "enemy_targets": [
+      {
+        "target": "North Korea/Kim Jong Un",
+        "mentions": 18,
+        "framing": "depraved regime, Rocket Man on suicide mission, threatens to totally destroy if forced to defend"
+      },
+      {
+        "target": "Iran",
+        "mentions": 14,
+        "framing": "corrupt dictatorship, murderous regime, chief exports are violence and chaos, worst deal in history"
+      },
+      {
+        "target": "Venezuela/Maduro",
+        "mentions": 12,
+        "framing": "socialist dictatorship, corrupt regime destroyed prosperous nation, failed ideology"
+      },
+      {
+        "target": "socialism/communism",
+        "mentions": 8,
+        "framing": "delivers anguish, devastation and failure wherever tried, discredited ideology"
+      },
+      {
+        "target": "terrorists",
+        "mentions": 15,
+        "framing": "radical Islamic terrorism, loser terrorists, scourge of our planet"
+      }
+    ],
+    "summary": "Trump delivers an aggressive nationalist address centered on sovereignty and denouncing adversaries. The rhetoric is confrontational and absolutist, framing global politics as a struggle between strong sovereign nations and rogue regimes. The infamous 'Rocket Man' threat and condemnations of Iran, Venezuela, and socialism dominate the message, with patriotism and national self-interest elevated as core values."
+  },
+  "sentiment": {
+    "overall_sentiment": -0.15,
+    "emotions": [
+      {
+        "emotion": "anger",
+        "intensity": 0.75
+      },
+      {
+        "emotion": "fear",
+        "intensity": 0.70
+      },
+      {
+        "emotion": "pride",
+        "intensity": 0.80
+      },
+      {
+        "emotion": "hope",
+        "intensity": 0.45
+      },
+      {
+        "emotion": "contempt",
+        "intensity": 0.85
+      },
+      {
+        "emotion": "joy",
+        "intensity": 0.15
+      },
+      {
+        "emotion": "sadness",
+        "intensity": 0.30
+      }
+    ],
+    "trajectory": [
+      {
+        "segment": "opening",
+        "sentiment": 0.25,
+        "dominant_emotion": "pride",
+        "key_quote": "The stock market is at an all-time high — a record. Unemployment is at its lowest level in 16 years, and because of our regulatory and other reforms, we have more people working in the United States today than ever before."
+      },
+      {
+        "segment": "middle",
+        "sentiment": -0.45,
+        "dominant_emotion": "contempt",
+        "key_quote": "The United States has great strength and patience, but if it is forced to defend itself or its allies, we will have no choice but to totally destroy North Korea. Rocket Man is on a suicide mission for himself and for his regime."
+      },
+      {
+        "segment": "closing",
+        "sentiment": 0.15,
+        "dominant_emotion": "pride",
+        "key_quote": "Are we still patriots? Do we love our nations enough to protect their sovereignty and to take ownership of their futures? Do we revere them enough to defend their interests, preserve their cultures, and ensure a peaceful world for their citizens?"
+      }
+    ],
+    "most_positive_quote": "We live in a time of extraordinary opportunity. Breakthroughs in science, technology, and medicine are curing illnesses and solving problems that prior generations thought impossible to solve.",
+    "most_negative_quote": "The United States has great strength and patience, but if it is forced to defend itself or its allies, we will have no choice but to totally destroy North Korea. Rocket Man is on a suicide mission for himself and for his regime.",
+    "emotional_arc_summary": "The speech oscillates between pride in American strength and accomplishments and contemptuous denunciations of adversaries. The dominant tone is confrontational rather than conciliatory, with sustained anger toward North Korea, Iran, and Venezuela. While Trump invokes hope for cooperation among sovereign nations, the overwhelming emotional weight leans toward warning and threat rather than optimism."
+  },
+  "topics": {
+    "primary_topics": [
+      {
+        "topic": "sovereignty and nationalism",
+        "relevance": 0.95,
+        "key_phrases": [
+          "strong, sovereign nations",
+          "America first",
+          "put your countries first",
+          "respect for sovereignty",
+          "patriotism"
+        ]
+      },
+      {
+        "topic": "North Korea nuclear threat",
+        "relevance": 0.90,
+        "key_phrases": [
+          "totally destroy North Korea",
+          "Rocket Man",
+          "reckless pursuit of nuclear weapons",
+          "denuclearization is only acceptable future"
+        ]
+      },
+      {
+        "topic": "Iran and terrorism",
+        "relevance": 0.85,
+        "key_phrases": [
+          "corrupt dictatorship",
+          "Iran Deal was one of the worst",
+          "radical Islamic terrorism",
+          "crush the loser terrorists"
+        ]
+      },
+      {
+        "topic": "socialism and Venezuela",
+        "relevance": 0.75,
+        "key_phrases": [
+          "socialism has been faithfully implemented",
+          "delivered anguish and devastation",
+          "Maduro regime",
+          "socialist dictatorship"
+        ]
+      },
+      {
+        "topic": "UN reform and burden sharing",
+        "relevance": 0.65,
+        "key_phrases": [
+          "we pay 22 percent of the entire budget",
+          "no nation should bear disproportionate share",
+          "United Nations must reform",
+          "accountable and effective"
+        ]
+      }
+    ],
+    "unique_topics": [
+      "Syrian conflict and Israel security",
+      "refugee resettlement costs",
+      "Cuban sanctions",
+      "Marshall Plan anniversary",
+      "U.S. Constitution 230th anniversary"
+    ],
+    "topic_transitions": "The speech moves from American economic success to global threats in a natural escalation. Trump transitions from abstract principles of sovereignty to specific rogue regimes (North Korea, Iran, Venezuela) using each as a case study of the broader ideological struggle. He connects disparate topics through the unifying theme of strong nations defending their interests against malign actors and failed ideologies.",
+    "summary": "The speech is dominated by confrontational foreign policy messaging, with sovereignty as the organizing principle. Trump spends significant time denouncing North Korea, Iran, and Venezuela while criticizing the UN itself. The nationalist message is clear: America will defend its interests first, expects allies to contribute fairly, and will use force if necessary against threats."
+  },
+  "linguistics": {
+    "reading_level": 7.2,
+    "avg_sentence_length": 19.8,
+    "vocabulary_diversity": 0.48,
+    "superlative_count": 38,
+    "superlative_examples": [
+      "totally destroy",
+      "greatest forces for good",
+      "worst and most one-sided transactions",
+      "best vehicle",
+      "strongest it has ever been",
+      "most controlled country in the world",
+      "oldest constitution",
+      "most important thing"
+    ],
+    "pronoun_usage": {
+      "i_me_my": 6.2,
+      "we_us_our": 38.5,
+      "they_them_their": 15.8
+    },
+    "filler_phrases": [
+      "I will tell you",
+      "believe me",
+      "frankly",
+      "let me remind you",
+      "thank you very much",
+      "as you know"
+    ],
+    "signature_words": [
+      "great",
+      "strong",
+      "beautiful",
+      "tremendous",
+      "rogue",
+      "corrupt",
+      "disaster",
+      "totally"
+    ],
+    "style_summary": "The UN speech uses slightly more formal language than Trump's domestic addresses but retains his characteristic simplicity and directness. Heavy use of collective pronouns creates an inclusive tone when discussing allies but shifts to confrontational 'they/them' language for adversaries. The memorable 'Rocket Man' insult exemplifies Trump's tendency to use vivid, unconventional language even in formal diplomatic settings."
+  }
+}
